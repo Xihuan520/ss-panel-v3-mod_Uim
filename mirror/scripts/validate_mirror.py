@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
@@ -62,6 +63,8 @@ def main() -> int:
     checks: dict[str, object] = {"generated_at": now(), "target": args.target}
 
     # Git refs.
+    # 上游原始 heads/tags。PR 引用在目标端映射为 refs/heads/pr/N[ -merge]，
+    # 因此需要把 bare 的 refs/pull/N/{head,merge} 还原成目标分支名后比较。
     rc, local_out, err = run([
         "git", "--git-dir", str(bare), "for-each-ref",
         "--format=%(objectname)\t%(refname)", "refs/heads", "refs/tags",
@@ -71,6 +74,29 @@ def main() -> int:
         local_refs = {}
     else:
         local_refs = parse_refs(local_out)
+
+    rc, pull_out, pull_err = run([
+        "git", "--git-dir", str(bare), "for-each-ref",
+        "--format=%(objectname)\t%(refname)", "refs/pull",
+    ])
+    if rc == 0:
+        for ref, sha in parse_refs(pull_out).items():
+            m = re.fullmatch(r"refs/pull/(\d+)/(head|merge)", ref)
+            if not m:
+                continue
+            number, kind = m.group(1), m.group(2)
+            suffix = "-merge" if kind == "merge" else ""
+            local_refs[f"refs/heads/pr/{number}{suffix}"] = sha
+    else:
+        warnings.append(f"read PR refs failed: {pull_err[:200]}")
+
+    # 归档 Release 会在工作仓库创建/移动 mirror-nightly-* 标签；它不是上游标签。
+    rc, work_tags_out, _ = run([
+        "git", "-C", str(work), "for-each-ref",
+        "--format=%(objectname)\t%(refname)", "refs/tags",
+    ])
+    if rc == 0:
+        local_refs.update(parse_refs(work_tags_out))
 
     rc, remote_out, err = run(["git", "ls-remote", f"https://github.com/{args.target}.git"])
     if rc != 0:
@@ -95,10 +121,10 @@ def main() -> int:
         errors.append(f"changed refs: {changed[:20]}")
     if extra_remote:
         warnings.append(f"extra remote refs not in local mirror: {extra_remote[:20]}")
-    pr_heads = [k for k in local_refs if k.startswith("refs/heads/pr/") and not k.endswith("-merge")]
-    pr_merges = [k for k in local_refs if k.startswith("refs/heads/pr/") and k.endswith("-merge")]
+    pr_heads = [k for k in local_refs if re.fullmatch(r"refs/heads/pr/\d+", k)]
+    pr_merges = [k for k in local_refs if re.fullmatch(r"refs/heads/pr/\d+-merge", k)]
     checks["git"] = {
-        "local_heads_tags": len(local_refs),
+        "local_expected_refs": len(local_refs),
         "remote_heads_tags": len(remote_refs),
         "pr_heads": len(pr_heads),
         "pr_merge_refs": len(pr_merges),
@@ -219,7 +245,7 @@ def main() -> int:
         f"- 目标仓库：https://github.com/{args.target}",
         "",
         "## Git 引用",
-        f"- 本地 heads/tags：{checks['git']['local_heads_tags']}",
+        f"- 本地预期引用（含 PR 映射和归档标签）：{checks['git']['local_expected_refs']}",
         f"- 远端 heads/tags：{checks['git']['remote_heads_tags']}",
         f"- PR 分支：{checks['git']['pr_heads']}；PR 合并引用：{checks['git']['pr_merge_refs']}",
         "",

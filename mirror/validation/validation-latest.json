@@ -1,42 +1,27 @@
 {
   "status": "failed",
-  "generated_at": "2026-12-31T17:51:19.990133+00:00",
+  "generated_at": "2026-12-31T18:00:42.212922+00:00",
   "errors": [
     "changed refs: ['refs/heads/master']"
   ],
   "warnings": [
-    "extra remote refs not in local mirror: ['refs/heads/pr/1', 'refs/heads/pr/1-merge', 'refs/heads/pr/2', 'refs/heads/pr/2-merge', 'refs/heads/pr/3', 'refs/heads/pr/3-merge', 'refs/heads/pr/4', 'refs/heads/pr/4-merge', 'refs/heads/pr/5', 'refs/heads/pr/5-merge', 'refs/heads/pr/6', 'refs/heads/pr/6-merge', 'refs/tags/mirror-nightly-20261231']",
     "extra metadata failures: 13",
     "25 attachment URLs failed after retries; evidence in attachments/errors",
     "16 external legacy URLs unavailable; see attachments/rescue/rescue-summary.json"
   ],
   "checks": {
-    "generated_at": "2026-12-31T17:51:18.708725+00:00",
+    "generated_at": "2026-12-31T18:00:40.534955+00:00",
     "target": "Xihuan520/ss-panel-v3-mod_Uim",
     "git": {
-      "local_heads_tags": 7,
+      "local_expected_refs": 20,
       "remote_heads_tags": 20,
-      "pr_heads": 0,
-      "pr_merge_refs": 0,
+      "pr_heads": 6,
+      "pr_merge_refs": 6,
       "missing_remote": [],
       "changed": [
         "refs/heads/master"
       ],
-      "extra_remote": [
-        "refs/heads/pr/1",
-        "refs/heads/pr/1-merge",
-        "refs/heads/pr/2",
-        "refs/heads/pr/2-merge",
-        "refs/heads/pr/3",
-        "refs/heads/pr/3-merge",
-        "refs/heads/pr/4",
-        "refs/heads/pr/4-merge",
-        "refs/heads/pr/5",
-        "refs/heads/pr/5-merge",
-        "refs/heads/pr/6",
-        "refs/heads/pr/6-merge",
-        "refs/tags/mirror-nightly-20261231"
-      ]
+      "extra_remote": []
     },
     "threads": {
       "stats": {
@@ -701,6 +686,16 @@
         "name": "ss-panel-v3-mod_Uim-master-7ab42a8b0eb158afa715f0b170b1466e4de1f9d5.tar.gz",
         "bytes": 180111830,
         "sha256": "1b673318ec6fda2c93c862a71f0e31a596fa8d58f48bb74422f9af22f4de17da"
+      },
+      {
+        "name": "ss-panel-v3-mod_Uim-master-e4006bdc8962df67525f806001c74238b97fce96-final.tar.gz",
+        "bytes": 180118819,
+        "sha256": "32dcd671aede4224d6805d3ee4c6910df0073ed12cec54ea8adcea1ce37b3b34"
+      },
+      {
+        "name": "ss-panel-v3-mod_Uim-master-f595b8a00444-audit.tar.gz",
+        "bytes": 180862415,
+        "sha256": "47e8bebed21775c8fbf84f7e9fcab25dd2c85614880c147246c2fc8d49c0ce3b"
       }
     ],
     "required_files": {
