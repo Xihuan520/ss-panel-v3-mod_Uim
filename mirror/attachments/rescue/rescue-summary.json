@@ -1,0 +1,323 @@
+{
+  "generated_at": "2026-12-31T17:50:04.511772+00:00",
+  "original_failed": 25,
+  "rescued": 9,
+  "still_unavailable": 16,
+  "unavailable": [
+    {
+      "url": "https://raw.githubusercontent.com/GeekQu/PANEL_DOC/master/GeekQu",
+      "sources": [
+        "config/.config.example.php"
+      ],
+      "attempts": [
+        {
+          "method": "original-browser",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "wayback",
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        }
+      ]
+    },
+    {
+      "url": "http://bufanyun.cn-bj.ufileos.com/uploads_ml/20200225_ee8edecdb148d579db6cb0e9904e6362.png",
+      "sources": [
+        "app/Controllers/Admin/AgentController.php",
+        "app/Models/AgentConfig.php"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "original-browser",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/lhie1/Rules/master/SSEncrypt.module",
+      "sources": [
+        "app/Utils/AppURI.php"
+      ],
+      "attempts": [
+        {
+          "method": "original-browser",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "https://d2v9y0dukr6mq2.cloudfront.net/video/thumbnail/J9H9WF0/night-sky-full-of-stars-fantasy-animation-made-of-magical-sparkly-light-particles-flickering-on-a-purple-blue-gradient-background_bajacpz7x_thumbnail-full01.png",
+      "sources": [
+        "public/assets/css/blk-design-system.css",
+        "public/assets/public/css/blk-design-system.css"
+      ],
+      "attempts": [
+        {
+          "method": "original-browser",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "http://source.icu-project.org/repos/icu/data/trunk/charset/data/xml/gb-18030-2000.xml",
+      "sources": [
+        "public/theme/malio/assets/modules/datatables/datatables.js"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "original-browser",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ecma-international.org/news/TC45_current_work/Office%20Open%20XML%20Part%204%20-%20Markup%20Language%20Reference.pdf",
+      "sources": [
+        "public/theme/malio/assets/modules/datatables/datatables.js"
+      ],
+      "attempts": [
+        {
+          "method": "original-browser",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "http://ktug.org/~nomos/harfbuzz-hangul/hangulshaper.pdf",
+      "sources": [
+        "public/theme/malio/assets/modules/datatables/datatables.js"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "original-browser",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "http://www.example.com/image.png",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/textile/test.js",
+        "public/theme/material/editor/lib/codemirror/mode/textile/test.js"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "original-browser",
+          "error": "HTTP 404"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "http://www.civil.usherbrooke.ca/cours/gci215a/empire-state-building.jpg",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/javascript/json-ld.html",
+        "public/theme/material/editor/lib/codemirror/mode/javascript/json-ld.html"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTPSConnectionPool(host='www.civil.usherbrooke.ca', port=443): Max retries exceeded with url: /cours/gci215a/empire-state-building.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='www.civil.usherbrooke.ca', port=443): Failed to resolve 'www.civil.usherbrooke.ca' ([Errno -2] Name or service"
+        },
+        {
+          "method": "original-browser",
+          "error": "HTTPConnectionPool(host='www.civil.usherbrooke.ca', port=80): Max retries exceeded with url: /cours/gci215a/empire-state-building.jpg (Caused by NameResolutionError(\"HTTPConnection(host='www.civil.usherbrooke.ca', port=80): Failed to resolve 'www.civil.usherbrooke.ca' ([Errno -2] Name or service not"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "http://infocenter.arm.com/help/topic/com.arm.doc.qrc0001l/QRC0001_UAL.pdf",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/gas/gas.js",
+        "public/theme/material/editor/lib/codemirror/mode/gas/gas.js"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "original-browser",
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0301h/DDI0301H_arm1176jzfs_r0p7_trm.pdf",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/gas/gas.js",
+        "public/theme/material/editor/lib/codemirror/mode/gas/gas.js"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "original-browser",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "https://s.yimg.com/os/mit/media/m/weather/images/icons/l/44d-100567.png",
+      "sources": [
+        "public/theme/malio/assets/modules/simple-weather/jquery.simpleWeather.js",
+        "public/theme/malio/assets/modules/simple-weather/jquery.simpleWeather.min.js"
+      ],
+      "attempts": [
+        {
+          "method": "original-browser",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Serbia_location_map_%28with_Kosovo%29.svg",
+      "sources": [
+        "public/theme/malio/assets/modules/jqvmap/dist/maps/jquery.vmap.serbia.js"
+      ],
+      "attempts": [
+        {
+          "method": "original-browser",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "http://www.google.com/images/logo_sm.gif",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/css/gss.html"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "original-browser",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/BlankMapTurkishProvincesRegions.svg",
+      "sources": [
+        "public/theme/malio/assets/modules/jqvmap/dist/maps/jquery.vmap.turkey.js"
+      ],
+      "attempts": [
+        {
+          "method": "original-browser",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    },
+    {
+      "url": "http://ethanschoonover.com/solarized/img/solarized-palette.png",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/theme/solarized.css",
+        "public/theme/material/editor/lib/codemirror/theme/solarized.css"
+      ],
+      "attempts": [
+        {
+          "method": "https-upgrade",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "original-browser",
+          "error": "HTTP 503"
+        },
+        {
+          "method": "wayback",
+          "ok": false,
+          "error": "no snapshot"
+        }
+      ]
+    }
+  ]
+}

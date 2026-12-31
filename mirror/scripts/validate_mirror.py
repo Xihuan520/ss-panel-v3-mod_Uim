@@ -162,6 +162,17 @@ def main() -> int:
     if failed:
         warnings.append(f"{len(failed)} attachment URLs failed after retries; evidence in attachments/errors")
 
+    rescue_summary = read_json(
+        mirror / "attachments" / "rescue" / "rescue-summary.json", {}
+    )
+    if rescue_summary:
+        checks["attachments"]["rescue"] = rescue_summary
+        if rescue_summary.get("still_unavailable", 0):
+            warnings.append(
+                f"{rescue_summary['still_unavailable']} external legacy URLs unavailable; "
+                "see attachments/rescue/rescue-summary.json"
+            )
+
     # Source snapshot and checksums.
     source_dir = run_dir / "source"
     source_files = sorted(source_dir.glob("*.tar.gz")) if source_dir.exists() else []
