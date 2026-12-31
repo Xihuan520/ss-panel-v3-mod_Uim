@@ -1,0 +1,1413 @@
+	<!doctype html>
+<html class="no-js lang-tc " lang="zh-hk">
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/public/img/favicon/apple-touch-icon.png"/>
+<link rel="icon" type="image/png" href="/public/img/favicon/favicon-32x32.png" sizes="32x32"/>
+<link rel="icon" type="image/png" href="/public/img/favicon/favicon-16x16.png" sizes="16x16"/>
+<link rel="manifest" href="/public/img/favicon/site.webmanifest" crossorigin="use-credentials"/>
+<link rel="shortcut icon" href="/public/img/favicon/favicon.ico"/>
+<meta name="msapplication-TileColor" content="#ffffff"/>
+<meta name="msapplication-config" content="/public/img/favicon/browserconfig.xml"/>
+<meta name="theme-color" content="#ffffff"/>
+
+<link rel="stylesheet" href="/assets/themes/main/css/style.css">
+<link rel="stylesheet" href="/assets/themes/main/css/cs.css">
+<link rel="stylesheet" href="/assets/themes/main/css/effo.css">
+<script id="6cc076e6727a87d6" src="https://o.alicdn.com/frontend-lib/common-lib/jquery.min.js" captchaType="esa"></script><script src="/assets/themes/main/js/default.js" type="module"></script>
+<script type="text/javascript" src="/assets/themes/main/js/jquery.min.js"></script>
+<script type="text/javascript" src="/assets/themes/main/js/common.js"></script>
+<noscript>
+  <style>
+	[data-aos] {
+	  visibility: visible !important;
+	  opacity: 1 !important;
+	  transform: none !important;
+	}
+	</style>
+</noscript>
+    <title>主頁 | 數字政策辦公室</title>
+    <meta name="keywords" content="數字政策辦公室">
+    <meta name="description" content="中華人民共和國香港特別行政區政府 - 數字政策辦公室官方網站">
+	
+</head>
+<body class="lang-en ">
+    
+  <div class="wrapper ">
+    <noscript>
+      <div class="no-js-alert">
+        <strong>Notice:</strong>
+        JavaScript is not enabled. Please enable JavaScript to view this site.
+      </div>
+    </noscript>
+    <!-- Skip to content -->
+<a class="sr-only sr-only-focusable" href="#main" id="skip-to-content">跳至主要內容</a>
+<!-- END skip to content  -->
+      <header class="page-head page-head--hidable">
+      <div class="container">
+    <div class="page-head__inner">
+      <a class="page-logo" href="/tc">
+        <img class="page-logo__img page-logo__img--lg" src="/public/img/common/logo-tc-black.svg" alt="數字政策辦公室標誌" />
+        <img class="page-logo__img page-logo__img--tablet" src="/public/img/common/logo-tc-black-tablet.svg" alt="數字政策辦公室標誌" />
+        <img class="page-logo__img page-logo__img--mobi" src="/public/img/common/logo-tc-black-mobile.svg" alt="數字政策辦公室標誌" />
+        <img class="page-logo__img page-logo__img--lg page-logo__img--white" src="/public/img/common/logo-tc-white.svg" alt="數字政策辦公室標誌" />
+        <img class="page-logo__img page-logo__img--tablet page-logo__img--white" src="/public/img/common/logo-tc-white-tablet.svg" alt="數字政策辦公室標誌" />
+        <img class="page-logo__img page-logo__img--mobi page-logo__img--white" src="/public/img/common/logo-tc-white-mobile.svg" alt="數字政策辦公室標誌" /> 
+      </a>
+      <div>
+        <div class="page-head__top-right">
+          <ul class="tools tools--lg">
+            <!-- <li class="tools__item">
+              <div class="dpo-info-box">
+                <span class="ico ico--weather"></span>
+                <span>21ºC</span> 
+                <span>濕度 73%</span>
+                <span class="dpo-info-box__dash"></span>
+                <span>最後更新 01:45pm</span>
+              </div>
+            </li> -->
+            <li class="tools__item lang d-inline-flex">
+              <ul class="seperate-list">
+                <li class="seperate-list__item">
+                  <a class="lang__item" lang="zh-CN" href="/sc">简</a>
+                </li>
+                <li class="seperate-list__item">
+                  <a class="lang__item" lang="en" href="/en">EN</a>
+                </li>
+              </ul>
+            </li>
+            <li class="tools__item tools__text-size">
+              <a class="tools__text-size-link" href="/tc/textsize/">字型大小</a>
+            </li>
+            <!-- <li class="tools__item">
+              <button class="tools__print js-print">
+                <span class="ico ico--print"></span>
+                <span class="sr-only">列印</span>
+              </button>
+            </li> -->
+            <li class="tools__item dropdown dropdown--share social js-social-whole">
+              <button class="dropdown__btn dropdown__btn--ico" id="dropdown-share" data-toggle="dropdown" data-display="static"
+                aria-expanded="false" type="button">
+                <span class="sr-only">分享</span>
+                <span class="ico ico--share-outline" aria-hidden="true"></span>
+              </button>
+              <!-- Sharing Box design and html TBC -->
+              <div class="dropdown__menu dropdown-menu dropdown-menu" >
+                  <ul class="social__list js-social-list">
+                    <li>
+                      <a class="social__link social__link--mail" data-media="email" href="javascript:;">
+                        <span class="sr-only">電子郵件</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="social__link social__link--facebook" data-media="facebook" href="javascript:;">
+                        <span class="sr-only">Facebook</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="social__link social__link--whatsapp" data-media="whatsapp" href="javascript:;">
+                        <span class="sr-only">Whatsapp</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="social__link social__link--weibo" data-media="weibo" href="javascript:;">
+                        <span class="sr-only">微博</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="social__link social__link--wechat" data-media="wechat" href="javascript:;">
+                        <span class="sr-only">微信</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="social__link social__link--twitter" data-media="twitter" href="javascript:;">
+                        <span class="sr-only">X</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="social__link social__link--rss" data-media="rss" href="/tc/news/latest/rss.data.xml">
+                        <!-- <span class="ico ico--rss"></span> -->
+                        <span class="sr-only">RSS</span>
+                      </a>
+                    </li>
+                  </ul>
+				<div class="wc-qrcode">
+					<p>微信中“掃描二維碼”，點擊“...”即可分享。</p>
+					<div id="wc-qrcode"><canvas width="256" height="256" style="display: none;"></canvas></div>
+				</div>
+              </div>
+            </li>
+            <li class="tools__item dropdown dropdown--search search d-inline-flex">
+              <button class="dropdown__btn dropdown__btn--ico btn-open-search btn-open-search--circle" id="dropdown-search" data-toggle="dropdown" data-display="static"  aria-expanded="false" type="button">
+                <span class="sr-only">開啟搜尋框</span>
+                <span class="ico ico--search" aria-hidden="true"></span>
+              </button>
+              <div class="dropdown__menu dropdown-menu dropdown-menu-right" >
+                
+                <!-- Search Box design and html TBC -->
+                <div class="dropdown__inner p-12">
+                  
+
+
+
+
+<form method="get" action="/tc/search/result.html" class="form listing-searchbar " novalidate="novalidate" >
+
+    <div class="form-row listing-searchbar__row">
+
+        
+
+        <div class="form-group form-group--block listing-searchbar__keywords listing-searchbar__keywords--with-border">
+            <div class="form-group__body">
+				<label class="form-group__label sr-only" for="keyword-search">搜尋關鍵字</label>
+                <input type="text" class="form-control textbox-input rounded-inputbox" id="keyword-search" name="query"
+                    placeholder="搜尋關鍵字" value="">
+            </div>
+        </div>
+        <div class="form-group form-group--btn listing-searchbar__btns">
+            <button type="submit" class="btn" aria-label="搜尋">搜尋</button>
+            <button type="reset" class="listing-searchbar__reset-btn listing-searchbar__reset-btn--desktop btn-icon-w-text" aria-label="重置">
+                <span class="btn-icon-w-text__top ico ico--button-reset" aria-hidden="true"></span>
+                <span class="btn-icon-w-text__bottom">
+                    重置
+                </span>
+            </button>
+            <button type="reset" class="listing-searchbar__reset-btn listing-searchbar__reset-btn--mobile btn btn--white" aria-label="重置">
+                <span class="ico ico--button-reset" aria-hidden="true"></span>
+                    重置
+            </button>
+        </div>
+    </div>
+
+
+</form>
+                  <a class="search-dropdown__close" href="javascript:;">
+                    <span class="ico ico--close"></span>
+                    <span class="sr-only">關閉搜尋框</span>
+                  </a>
+                </div>
+                
+              </div>
+            </li>
+          </ul>
+          <ul class="tools tools--mobi">
+            <li class="tools__item dropdown dropdown--search search">
+              <button class="dropdown__btn dropdown__btn--ico btn-open-search" id="dropdown-search-mobi" data-toggle="dropdown" data-display="static"  aria-expanded="false" type="button">
+                <span class="sr-only">開啟行動裝置搜尋框</span>
+                <span class="ico ico--search" aria-hidden="true"></span>
+              </button>
+              <div class="dropdown__menu dropdown-menu dropdown-menu-right">
+                
+                <!-- Mobile Search Box design and html TBC -->
+                 <div class="dropdown__inner p-8">
+                    
+
+
+
+
+<form method="get" action="/tc/search/result.html" class="form listing-searchbar " novalidate="novalidate" >
+
+    <div class="form-row listing-searchbar__row">
+
+        
+
+        <div class="form-group form-group--block listing-searchbar__keywords listing-searchbar__keywords--with-border">
+            <div class="form-group__body">
+				<label class="form-group__label sr-only" for="keyword-search-mobi">在行動裝置搜尋欄中搜尋關鍵字</label>
+                <input type="text" class="form-control textbox-input rounded-inputbox" id="keyword-search-mobi" name="query"
+                    placeholder="搜尋關鍵字" value="">
+            </div>
+        </div>
+        <div class="form-group form-group--btn listing-searchbar__btns">
+            <button type="submit" class="btn" aria-label="搜尋">搜尋</button>
+            <button type="reset" class="listing-searchbar__reset-btn listing-searchbar__reset-btn--desktop btn-icon-w-text" aria-label="重置">
+                <span class="btn-icon-w-text__top ico ico--button-reset" aria-hidden="true"></span>
+                <span class="btn-icon-w-text__bottom">
+                    重置
+                </span>
+            </button>
+            <button type="reset" class="listing-searchbar__reset-btn listing-searchbar__reset-btn--mobile btn btn--white" aria-label="重置">
+                <span class="ico ico--button-reset" aria-hidden="true"></span>
+                    重置
+            </button>
+        </div>
+    </div>
+
+
+</form>
+                    <a class="search-dropdown__close" href="javascript:;">
+                      <span class="ico ico--close"></span>
+                      <span class="sr-only">關閉搜尋框</span>
+                    </a>
+                 </div>
+                
+              </div>
+            </li>
+            <li class="tools__item">
+              <button id="mobi-lang-btn" type="button" data-toggle="modal" data-target="#mobi-lang-menu" aria-label="打開語言選單">
+                <span class="ico ico--language"></span>
+              </button>
+              <div class="modal fade mobi-panel" tabindex="-1" role="dialog" id="mobi-lang-menu" aria-labelledby="mobi-lang-btn" aria-hidden="true">
+                <div class="modal-dialog mobi-panel__inner" role="document">
+                  <div class="mobi-menu-header-row">
+                    <div class="container">
+                      <div class="mobi-menu-header-row__inner">
+                        <div class="mobi-menu-header-row__left">
+                          
+                          <img class="" src="/public/img/common/logo-tc-black-mobile.svg" alt="數字政策辦公室標誌">
+                          
+                        </div>
+                        <div class="mobi-menu-header-row__right">
+                          <button class="mobi-menu-header-row__close-btn btn-close-mobi-menu ico ico--cross" data-dismiss="modal"
+                            aria-label="關閉語言選單" type="button">
+                            <span class="sr-only" data-nosnippet="true">關閉</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mobi-menu">
+                    <div class="mobi-menu__item mobi-menu__item--lv1">
+                      <p class="mobi-menu__link mobi-menu__link--lv1">語言</p>
+                    </div>
+                    <ul class="mobi-menu__list">
+                      <li class="mobi-menu__item mobi-menu__item--lv3">
+                        <a class="mobi-menu__link mobi-menu__link--lv3" href="/sc" hreflang="zh-CN">简体</a>
+                      </li>
+                      <li class="mobi-menu__item mobi-menu__item--lv3">
+                        <a class="mobi-menu__link mobi-menu__link--lv3" href="/en" hreflang="en">English</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="tools__item">
+              <button id="mobile-menu-trigger" class="tools__menu" data-toggle="modal" data-target="#mobile-menu" aria-label="打開選單">
+                 <span class="ico ico--menu"></span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+		<div class="page-head__btm d-none d-lg-block">
+   <nav class="menu js-menu" aria-label="primary">
+      <ul class="menu__list menu__list--lv1">
+         <li class="menu__item menu__item--lv1 has-sub"><a class="menu__link menu__link--lv1" href="/tc/about_us/">關於我們</a><div class="menu__list--lv2-wrapper-wrapper">
+               <div class="menu__list--lv2-wrapper">
+                  <ul class="menu__list menu__list--lv2">
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/about_us/org_chart/">組織圖</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/about_us/committees/">諮詢委員會及小組委員會</a></li>
+                     <li class="menu__item menu__item--lv2 has-sub"><a class="menu__link menu__link--lv2" href="/tc/about_us/work_force/">專業人員</a><div class="menu__list--lv3-wrapper">
+                           <ul class="menu__list menu__list--lv3">
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/about_us/work_force/government_it_staff/">政府資訊科技人員</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/about_us/work_force/management_services_officer/">管理參議主任</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/about_us/work_force/contract_staff_services/">資訊科技合約員工服務</a></li>
+                           </ul>
+                        </div>
+                     </li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/about_us/vacancies/">職位空缺</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/about_us/estimates/">開支預算</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/about_us/perf_pledges/">服務承諾</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/about_us/consolidated_annual_open_data_plans/">年度整合開放數據計劃（包含空間數據計劃）</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/about_us/environment_management/">數字政策辦公室的環保管理工作</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/about_us/facts/">資料和數字</a></li>
+                  </ul>
+               </div>
+            </div>
+         </li>
+         <li class="menu__item menu__item--lv1 has-sub"><a class="menu__link menu__link--lv1" href="/tc/our_work/">我們的工作</a><div class="menu__list--lv2-wrapper-wrapper">
+               <div class="menu__list--lv2-wrapper">
+                  <ul class="menu__list menu__list--lv2">
+                     <li class="menu__item menu__item--lv2 has-sub"><a class="menu__link menu__link--lv2" href="/tc/our_work/digital_government/">數字政府</a><div class="menu__list--lv3-wrapper">
+                           <ul class="menu__list menu__list--lv3">
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_government/policies_targets_measures/">數字政府政策、目標和措施</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_government/business_facilitation/">方便營商</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_government/e_government/">數字政府共用系統</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_government/suppliers/">供應商社群</a></li>
+                           </ul>
+                        </div>
+                     </li>
+                     <li class="menu__item menu__item--lv2 has-sub"><a class="menu__link menu__link--lv2" href="/tc/our_work/data_governance/">數據治理</a><div class="menu__list--lv3-wrapper">
+                           <ul class="menu__list menu__list--lv3">
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/data_governance/policies_standards/">優化數據治理</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/data_governance/management_consultancy/">管理顧問</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/data_governance/common_data_platforms/">共用數據平台及服務</a></li>
+                           </ul>
+                        </div>
+                     </li>
+                     <li class="menu__item menu__item--lv2 has-sub"><a class="menu__link menu__link--lv2" href="/tc/our_work/digital_infrastructure/">數字基建</a><div class="menu__list--lv3-wrapper">
+                           <ul class="menu__list menu__list--lv3">
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/business_window/">政府資訊科技業務的信息</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/domain_name_administration/">互聯網域名管理</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/industry_development/">產業發展</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/information_cyber_security/">資訊及網絡安全</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/mainland/">與內地合作</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/methodology/">專業方法</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/other_economies/">與其他經濟體系合作</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/legal_framework/">法律架構</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/smart_lampposts/">多功能智慧燈柱</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/smart_id/">多用途智能身份證</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/digital_inclusion/">數碼共融及數碼無障礙</a></li>
+                              <li class="menu__item menu__item--lv3"><a class="menu__link menu__link--lv3" href="/tc/our_work/digital_infrastructure/sie_fund/">社會創新及創業發展基金（社創基金）</a></li>
+                           </ul>
+                        </div>
+                     </li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/success_stories/">成功案例</a></li>
+                  </ul>
+               </div>
+            </div>
+         </li>
+         <li class="menu__item menu__item--lv1 has-sub"><a class="menu__link menu__link--lv1" href="/tc/initiatives/">主要措施</a><div class="menu__list--lv2-wrapper-wrapper">
+               <div class="menu__list--lv2-wrapper">
+                  <ul class="menu__list menu__list--lv2">
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/digital_infrastructure/mainland/gbacbdf/">促進粵港澳大灣區數據跨境流動</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/data_governance/common_data_platforms/iam_smart/">「智方便」 </a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/digital_infrastructure/industry_development/ai_subsidy_scheme/">人工智能資助計劃</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="https://ai.digitalpolicy.gov.hk/tc/">AI資訊平台</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/data_governance/policies_standards/hk_ai_research_development_institute/">香港人工智能研發院</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="https://www.it-lab.gov.hk/tc/index.php">學校IT創新實驗室計劃</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="https://www2.smartlab.gov.hk/tc/index.xhtml">智慧政府創新實驗室</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/digital_government/">推動數字政府</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/digital_infrastructure/digital_inclusion/">推動數碼共融及數碼無障礙</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/data_governance/policies_standards/">優化數據治理</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/digital_infrastructure/information_cyber_security/">提升資訊及網絡安全</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/our_work/digital_infrastructure/mainland/">促進與內地數字化發展</a></li>
+                  </ul>
+               </div>
+            </div>
+         </li>
+         <li class="menu__item menu__item--lv1 has-sub"><a class="menu__link menu__link--lv1" href="/tc/news/latest/">最新消息</a><div class="menu__list--lv2-wrapper-wrapper">
+               <div class="menu__list--lv2-wrapper">
+                  <ul class="menu__list menu__list--lv2">
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/news/latest/">近期更新</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/news/press_releases/">新聞公報</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/news/events/">活動</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/news/legco_papers/">立法會文件</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/news/publications/">刊物</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/news/consultations/">諮詢文件</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/news/notices/">一般告示</a></li>
+                  </ul>
+               </div>
+            </div>
+         </li>
+         <li class="menu__item menu__item--lv1 has-sub"><a class="menu__link menu__link--lv1" href="/tc/service_desk/">相關資源</a><div class="menu__list--lv2-wrapper-wrapper">
+               <div class="menu__list--lv2-wrapper">
+                  <ul class="menu__list menu__list--lv2">
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/service_desk/access_to_information/">公開資料</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/service_desk/equal_opportunities/">平等機會</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/service_desk/public_forms/">公用表格</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/service_desk/eservices/">電子服務</a></li>
+                     <li class="menu__item menu__item--lv2"><a class="menu__link menu__link--lv2" href="/tc/service_desk/related_links/">相關網址</a></li>
+                  </ul>
+               </div>
+            </div>
+         </li>
+         <li class="menu__item menu__item--lv1"><a class="menu__link menu__link--lv1" href="/tc/contact_us/">聯絡我們</a></li>
+      </ul>
+   </nav>
+</div>
+      </div>
+    </div>
+  </div>    </header>
+    <div class="modal fade mobi-panel js-modal-fix-side-padding" tabindex="-1" role="dialog" id="mobile-menu" aria-labelledby="mobile-menu-trigger" aria-hidden="true">
+   <div class="modal-dialog mobi-panel__inner" role="document">
+      <div class="mobi-menu-header-row">
+         <div class="container">
+            <div class="mobi-menu-header-row__inner">
+               <div class="mobi-menu-header-row__left"><img class="" alt="數字政策辦公室標誌" src="/public/img/common/logo-tc-black-mobile.svg"></div>
+               <div class="mobi-menu-header-row__right"><button class="mobi-menu-header-row__close-btn btn-close-mobi-menu ico ico--cross" data-dismiss="modal" type="button" aria-label="關閉"><span class="sr-only" data-nosnippet="true">關閉</span></button></div>
+            </div>
+         </div>
+      </div>
+      <nav class="mobi-menu">
+         <ul class="mobi-menu__list mobi-menu__list--lv1">
+            <li class="mobi-menu__item mobi-menu__item--lv1 has-sub"><a class="mobi-menu__link mobi-menu__link--lv1" href="/tc/about_us/">關於我們</a><ul class="mobi-menu__list mobi-menu__list--lv2">
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/org_chart/">組織圖</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/committees/">諮詢委員會及小組委員會</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2 has-sub"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/work_force/">專業人員</a><ul class="mobi-menu__list mobi-menu__list--lv3">
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/about_us/work_force/government_it_staff/">政府資訊科技人員</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/about_us/work_force/management_services_officer/">管理參議主任</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/about_us/work_force/contract_staff_services/">資訊科技合約員工服務</a></li>
+                     </ul>
+                  </li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/vacancies/">職位空缺</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/estimates/">開支預算</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/perf_pledges/">服務承諾</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/consolidated_annual_open_data_plans/">年度整合開放數據計劃（包含空間數據計劃）</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/environment_management/">數字政策辦公室的環保管理工作</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/about_us/facts/">資料和數字</a></li>
+               </ul>
+            </li>
+            <li class="mobi-menu__item mobi-menu__item--lv1 has-sub"><a class="mobi-menu__link mobi-menu__link--lv1" href="/tc/our_work/">我們的工作</a><ul class="mobi-menu__list mobi-menu__list--lv2">
+                  <li class="mobi-menu__item mobi-menu__item--lv2 has-sub"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/digital_government/">數字政府</a><ul class="mobi-menu__list mobi-menu__list--lv3">
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_government/policies_targets_measures/">數字政府政策、目標和措施</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_government/business_facilitation/">方便營商</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_government/e_government/">數字政府共用系統</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_government/suppliers/">供應商社群</a></li>
+                     </ul>
+                  </li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2 has-sub"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/data_governance/">數據治理</a><ul class="mobi-menu__list mobi-menu__list--lv3">
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/data_governance/policies_standards/">優化數據治理</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/data_governance/management_consultancy/">管理顧問</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/data_governance/common_data_platforms/">共用數據平台及服務</a></li>
+                     </ul>
+                  </li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2 has-sub"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/digital_infrastructure/">數字基建</a><ul class="mobi-menu__list mobi-menu__list--lv3">
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/business_window/">政府資訊科技業務的信息</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/domain_name_administration/">互聯網域名管理</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/industry_development/">產業發展</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/information_cyber_security/">資訊及網絡安全</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/mainland/">與內地合作</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/methodology/">專業方法</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/other_economies/">與其他經濟體系合作</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/legal_framework/">法律架構</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/smart_lampposts/">多功能智慧燈柱</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/smart_id/">多用途智能身份證</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/digital_inclusion/">數碼共融及數碼無障礙</a></li>
+                        <li class="mobi-menu__item mobi-menu__item--lv3"><a class="mobi-menu__link mobi-menu__link--lv3" href="/tc/our_work/digital_infrastructure/sie_fund/">社會創新及創業發展基金（社創基金）</a></li>
+                     </ul>
+                  </li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/success_stories/">成功案例</a></li>
+               </ul>
+            </li>
+            <li class="mobi-menu__item mobi-menu__item--lv1 has-sub"><a class="mobi-menu__link mobi-menu__link--lv1" href="/tc/initiatives/">主要措施</a><ul class="mobi-menu__list mobi-menu__list--lv2">
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/digital_infrastructure/mainland/gbacbdf/">促進粵港澳大灣區數據跨境流動</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/data_governance/common_data_platforms/iam_smart/">「智方便」 </a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/digital_infrastructure/industry_development/ai_subsidy_scheme/">人工智能資助計劃</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="https://ai.digitalpolicy.gov.hk/tc/">AI資訊平台</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/data_governance/policies_standards/hk_ai_research_development_institute/">香港人工智能研發院</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="https://www.it-lab.gov.hk/tc/index.php">學校IT創新實驗室計劃</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="https://www2.smartlab.gov.hk/tc/index.xhtml">智慧政府創新實驗室</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/digital_government/">推動數字政府</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/digital_infrastructure/digital_inclusion/">推動數碼共融及數碼無障礙</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/data_governance/policies_standards/">優化數據治理</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/digital_infrastructure/information_cyber_security/">提升資訊及網絡安全</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/our_work/digital_infrastructure/mainland/">促進與內地數字化發展</a></li>
+               </ul>
+            </li>
+            <li class="mobi-menu__item mobi-menu__item--lv1 has-sub"><a class="mobi-menu__link mobi-menu__link--lv1" href="/tc/news/latest/">最新消息</a><ul class="mobi-menu__list mobi-menu__list--lv2">
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/news/latest/">近期更新</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/news/press_releases/">新聞公報</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/news/events/">活動</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/news/legco_papers/">立法會文件</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/news/publications/">刊物</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/news/consultations/">諮詢文件</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/news/notices/">一般告示</a></li>
+               </ul>
+            </li>
+            <li class="mobi-menu__item mobi-menu__item--lv1 has-sub"><a class="mobi-menu__link mobi-menu__link--lv1" href="/tc/service_desk/">相關資源</a><ul class="mobi-menu__list mobi-menu__list--lv2">
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/service_desk/access_to_information/">公開資料</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/service_desk/equal_opportunities/">平等機會</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/service_desk/public_forms/">公用表格</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/service_desk/eservices/">電子服務</a></li>
+                  <li class="mobi-menu__item mobi-menu__item--lv2"><a class="mobi-menu__link mobi-menu__link--lv2" href="/tc/service_desk/related_links/">相關網址</a></li>
+               </ul>
+            </li>
+            <li class="mobi-menu__item mobi-menu__item--lv1"><a class="mobi-menu__link mobi-menu__link--lv1" href="/tc/contact_us/">聯絡我們</a></li>
+         </ul>
+      </nav>
+      <div class="container">
+         <div class="mobi-menu-footer-row"><a class="tools__text-size-link" href="/tc/textsize/">字型大小</a></div>
+         <div class="mobi-menu-share-row">
+            <ul class="social__list-mobile js-social-list">
+               <li><a class="social__link social__link--mail" data-media="email" href="javascript:;"><span class="sr-only">Email</span></a></li>
+               <li><a class="social__link social__link--facebook" data-media="facebook" href="javascript:;"><span class="sr-only">Facebook</span></a></li>
+               <li><a class="social__link social__link--whatsapp" data-media="whatsapp" href="javascript:;"><span class="sr-only">Whatsapp</span></a></li>
+               <li><a class="social__link social__link--weibo" data-media="weibo" href="javascript:;"><span class="sr-only">Weibo</span></a></li>
+               <li><a class="social__link social__link--wechat" data-media="wechat" href="javascript:;"><span class="sr-only">Wechat</span></a></li>
+               <li><a class="social__link social__link--twitter" data-media="twitter" href="javascript:;"><span class="sr-only">X</span></a></li>
+               <li><a class="social__link social__link--rss" data-media="rss" href="/en/news/latest/rss.data.xml"><span class="sr-only">RSS</span></a></li>
+            </ul>
+         </div>
+      </div>
+   </div>
+</div>    
+    <div id="header-scroll-anchor"></div>
+
+    <main id="main" class="page-content " tabindex="-1">
+        
+    <!-- Main Banner (Slider) -->
+    <section class="keyvisual">
+   <div class="keyvisual__top">
+      <div class="keyvisual__slider js-swiper swiper" data-autoplay-interval="5000">
+         <div class="swiper-wrapper">
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="/tc/about_us/" target="_self"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/hero-banner-01.jpg 1x,  /public/img/keyvisual/hero-banner-01.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/hero-banner-mobile-01-1x.jpg 1x,  /public/img/keyvisual/hero-banner-mobile-01-1x.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/hero-banner-01.jpg" alt="以數字政策驅動智慧創新"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">以數字政策驅動智慧創新</span><p class="keyvisual__subtitle">我們的願景</p><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="/tc/our_work/digital_infrastructure/mainland/gbacbdf/" target="_self"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/CBDF_deskop.jpg 1x,  /public/img/keyvisual/CBDF_deskop.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/CBDF_mobile.jpg 1x,  /public/img/keyvisual/CBDF_mobile.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/CBDF_deskop.jpg" alt="促進粵港澳大灣區數據跨境流動"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">促進粵港澳大灣區數據跨境流動</span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="https://www.isd.gov.hk/nationalsecurity/chi/" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/Safeguarding_Desktop_TC.jpg 1x,  /public/img/keyvisual/Safeguarding_Desktop_TC.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/Safeguarding_Mobile_TC.jpg 1x,  /public/img/keyvisual/Safeguarding_Mobile_TC.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/Safeguarding_Desktop_TC.jpg" alt="維護國家安全"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title"><br><br><br><br></span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="/tc/about_us/vacancies/" target="_self"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/APII_2026_Desktop.jpg 1x,  /public/img/keyvisual/APII_2026_Desktop.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/APII_2026_Mobile.jpg 1x,  /public/img/keyvisual/APII_2026_Mobile.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/APII_2026_Desktop.jpg" alt="現正招聘 — 二級系統分析／程序編製主任 （截止日期：2027年1月8日下午6時）"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">現正招聘 — <br>二級系統分析／程序編製主任</span><p class="keyvisual__subtitle">（截止日期：2027年1月8日下午6時）</p><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="/tc/our_work/digital_infrastructure/digital_inclusion/" target="_self"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/smart_silver_Invitation_desktop_tc.jpg 1x,  /public/img/keyvisual/smart_silver_Invitation_desktop_tc.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/smart_silver_Invitation_mobile_tc.jpg 1x,  /public/img/keyvisual/smart_silver_Invitation_mobile_tc.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/smart_silver_Invitation_desktop_tc.jpg" alt="「友智識」社區數碼共融計劃"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title"><br><br><br></span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="/tc/our_work/digital_infrastructure/digital_inclusion/ict_training_programmes_for_elderly/" target="_self"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/Training_2026_2028_Desktop.png 1x,  /public/img/keyvisual/Training_2026_2028_Desktop.png 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/Training_2026_2028_Mobile.png 1x,  /public/img/keyvisual/Training_2026_2028_Mobile.png 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/Training_2026_2028_Desktop.png" alt="「友智識」長者進階數碼培訓計劃：2026-2028年度課程現正接受報名 費用全免"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title"><br><br><br></span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="https://sb.corpid.gov.hk/?lang=tc" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/CorpID_Sandbox_Banner_desktop.png 1x,  /public/img/keyvisual/CorpID_Sandbox_Banner_desktop.png 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/CorpID_Sandbox_Banner_mobile.png 1x,  /public/img/keyvisual/CorpID_Sandbox_Banner_mobile.png 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/CorpID_Sandbox_Banner_desktop.png" alt="「數碼企業身份」沙盒計劃"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">「數碼企業身份」沙盒計劃</span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="http://www.iamsmart.gov.hk/tc/" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/iamsmart_Banner_Desktop_TC.jpg 1x,  /public/img/keyvisual/iamsmart_Banner_Desktop_TC.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/iamsmart_Banner_Mobile_TC.jpg 1x,  /public/img/keyvisual/iamsmart_Banner_Mobile_TC.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/iamsmart_Banner_Desktop_TC.jpg" alt="「智方便」登記加倍方便 生活加倍輕鬆"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">「智方便」</span><p class="keyvisual__subtitle">登記加倍方便 生活加倍輕鬆</p><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="dark"><a href="https://www.1823.gov.hk/tc/faq/service-categories" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/1823_Decktop.png 1x,  /public/img/keyvisual/1823_Decktop.png 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/1823_Mobile.png 1x,  /public/img/keyvisual/1823_Mobile.png 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/1823_Decktop.png" alt="智能助理「一一」"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">智能助理「一一」</span><p class="keyvisual__subtitle">為市民解答1823所有服務範疇的常見查詢</p><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="dark"><a href="https://aisc.cyberport.hk/aiss/zh-hk/" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/AISS_Decktop.jpg 1x,  /public/img/keyvisual/AISS_Decktop.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/AISS_Mobile.jpg 1x,  /public/img/keyvisual/AISS_Mobile.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/AISS_Decktop.jpg" alt="人工智能資助計劃"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">人工智能資助計劃</span><p class="keyvisual__subtitle">現已接受申請</p><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="https://www.cybersechub.hk/tc/home/" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/CybersecInfohub_Desktop.png 1x,  /public/img/keyvisual/CybersecInfohub_Desktop.png 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/Cybersec_Infohub_Mobile.png 1x,  /public/img/keyvisual/Cybersec_Infohub_Mobile.png 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/CybersecInfohub_Desktop.png" alt="Cybersec Infohub"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">Cybersec Infohub</span><p class="keyvisual__subtitle">互信 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 協作 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 共享 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 支援</p><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="https://www.smartcity.gov.hk/tc.html" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/smartcity_desktop.png 1x,  /public/img/keyvisual/smartcity_desktop.png 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/smartcity_moblie.png 1x,  /public/img/keyvisual/smartcity_moblie.png 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/smartcity_desktop.png" alt="香港智慧城市"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">香港智慧城市</span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="/tc/our_work/digital_infrastructure/industry_development/common_wifi_branding" target="_self"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/wifi_desktop.jpg 1x,  /public/img/keyvisual/wifi_desktop.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/wifi_Mobile.jpg 1x,  /public/img/keyvisual/wifi_Mobile.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/wifi_desktop.jpg" alt="Wi-Fi.HK"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">Wi-Fi.HK</span><p class="keyvisual__subtitle">攜手共建Wi-Fi連通城市</p><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="/tc/our_work/digital_infrastructure/digital_inclusion/accessibility" target="_self"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/digital_accessibility_Desktop.jpg 1x,  /public/img/keyvisual/digital_accessibility_Desktop.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/digital_accessibility_Mobile.jpg 1x,  /public/img/keyvisual/digital_accessibility_Mobile.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/digital_accessibility_Desktop.jpg" alt="數碼無障礙運動"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">數碼無障礙運動</span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="https://www.govcert.gov.hk/tc/index.html" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/GovCERT_desktop.png 1x,  /public/img/keyvisual/GovCERT_desktop.png 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/GovCERT_mobile.png 1x,  /public/img/keyvisual/GovCERT_mobile.png 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/GovCERT_desktop.png" alt="GovCert.HK 政府電腦保安事故協調中心"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title"><img src="/public/img/keyvisual/govcert_logo_tc.png" alt="GovCert.HK 政府電腦保安事故協調中心"/> </span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="https://www.cybersecurity.hk/tc/index.php" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/CSIP_desktop.png 1x,  /public/img/keyvisual/CSIP_desktop.png 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/CSIP_moblie.png 1x,  /public/img/keyvisual/CSIP_moblie.png 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/CSIP_desktop.png" alt="網絡安全資訊站"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">網絡安全資訊站</span><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+            <div class="keyvisual__slide swiper-slide js-swiper-item" data-swiper-theme="light"><a href="https://www.gov.hk/tc" target="_blank"><span class="keyvisual__img"><picture>
+                        <source srcset="/public/img/keyvisual/GovHK_desktop.jpg 1x,  /public/img/keyvisual/GovHK_desktop.jpg 2x" media="(min-width: 992px)">
+                        <source srcset="/public/img/keyvisual/GovHK_mobile.jpg 1x,  /public/img/keyvisual/GovHK_mobile.jpg 2x" media="(max-width: 991.98px)"><img src="/public/img/keyvisual/GovHK_desktop.jpg" alt="香港政府一站通"></picture></span><span class="container"><span class="keyvisual__content"><span class="keyvisual__title">香港政府一站通</span><p class="keyvisual__subtitle">一站式獲取公共資訊和服務</p><span class="btn keyvisual__content-btn"><span class="btn__text">了解更多</span></span></span></span></a></div>
+         </div>
+      </div>
+   </div>
+   <div class="keyvisual__btm">
+      <div class="keyvisual__control">
+         <div class="container">
+            <div class="keyvisual__control-inner">
+               <div class="js-swiper-control js-swiper-pagination"></div><button class="keyvisual__arrow keyvisual__arrow--prev" aria-label="上一張投影片"><span class="ico ico--prev" aria-hidden="true"></span></button><button class="keyvisual__arrow keyvisual__arrow--next" aria-label="下一張投影片"><span class="ico ico--next" aria-hidden="true"></span></button></div>
+         </div>
+      </div>
+      <div class="keyvisual__progress"></div>
+      <div class="keyvisual__next-text"><span class="sr-only">描述下一張投影片</span><div class="container keyvisual__next-text-container">
+            <div class="keyvisual__next-line">
+               <div class="keyvisual__next-title"></div>
+            </div>
+            <div class="keyvisual__next-line">
+               <div class="keyvisual__next-subtitle"></div>
+            </div>
+         </div>
+      </div>
+      <div class="keyvisual__next-preview"><button class="keyvisual__next-img"><span class="sr-only">下一張投影片</span></button></div>
+   </div>
+</section>
+    <h1 class="sr-only">主頁</h1>
+    <!-- Who we are -->
+    <section class="expand-slider" id="who-we-are">
+  <!-- <span class="expand-slider__start"></span> -->
+  <div class="expand-slider__inner">
+      <span class="expand-slider__inner-bg" aria-hidden="true"></span>
+      <div class="expand-slider__top">
+
+          <div class="expand-slider__title-wrapper" data-aos="fade-up">
+              <h2 class="expand-slider__prefix">關於我們</h2>
+              <div class="expand-slider__title split-text">推行以數據、市民和結果為本的數字政策</div>
+          </div>
+
+
+          <div class="expand-slider__content-wrapper" data-aos="fade-up">
+
+              <div class="expand-slider-slogan">
+                  <div class="expand-slider-slogan__title">
+                     以<strong>數字政策</strong>驅動智慧創新
+                  </div>
+              </div>
+
+              <div class="expand-slider-box">
+                  <div class="expand-slider-box__left">
+                  </div>
+
+                  <!-- Swiper -->
+
+                  <div class="expand-slider-box__right">
+                      <div class="expand-slider-box__pic-swiper js-swiper-container slider-normal">
+                          <div class="js-swiper swiper">
+                              <div class="swiper-wrapper js-swiper-list slider__list">
+                                  
+
+                                  <div class="js-swiper-item swiper-slide">
+                                      <a href="/tc/our_work/digital_government/" class="expand-slider-item">
+
+                                          <div class="expand-slider-item__pic-wrapper">
+                                              <picture class="expand-slider-item__pic placeholder">
+                                                  <source srcset="/assets/shared/img/image-digital-government.jpg 1x, /assets/shared/img/image-digital-government.jpg 2x"
+                                                      type="image/jpg"><img src="/assets/shared/img/image-digital-government.jpg"
+                                                      class="expand-slider-item__img placeholder__item" alt=""
+                                                      loading="lazy">
+                                              </picture>
+                                          </div>
+
+                                          <div class="expand-slider-item__text-wrapper">
+                                              <p class="expand-slider-item__title">
+                                                數字政府
+                                              </p>
+
+                                              <div class="expand-slider-item__learn-more-wrapper">
+                                                  <span class="expand-slider-item__learn-more-btn btn">
+                                                      <span class="btn__text">
+                                                          了解更多
+                                                      </span>
+                                                  </span>
+                                              </div>
+                                          </div>
+                                      </a>
+                                  </div>
+                                  
+
+                                  <div class="js-swiper-item swiper-slide">
+                                      <a href="/tc/our_work/data_governance/" class="expand-slider-item">
+
+                                          <div class="expand-slider-item__pic-wrapper">
+                                              <picture class="expand-slider-item__pic placeholder">
+                                                  <source srcset="/assets/shared/img/image-data-governance.jpg 1x, /assets/shared/img/image-data-governance.jpg 2x"
+                                                      type="image/jpg"><img src="/assets/shared/img/image-data-governance.jpg"
+                                                      class="expand-slider-item__img placeholder__item" alt=""
+                                                      loading="lazy">
+                                              </picture>
+                                          </div>
+
+                                          <div class="expand-slider-item__text-wrapper">
+                                              <p class="expand-slider-item__title">
+                                                數據治理
+                                              </p>
+
+                                              <div class="expand-slider-item__learn-more-wrapper">
+                                                  <span class="expand-slider-item__learn-more-btn btn">
+                                                      <span class="btn__text">
+                                                          了解更多
+                                                      </span>
+                                                  </span>
+                                              </div>
+                                          </div>
+                                      </a>
+                                  </div>
+                                  
+
+                                  <div class="js-swiper-item swiper-slide">
+                                      <a href="/tc/our_work/digital_infrastructure/" class="expand-slider-item">
+
+                                          <div class="expand-slider-item__pic-wrapper">
+                                              <picture class="expand-slider-item__pic placeholder">
+                                                  <source srcset="/assets/shared/img/image-information-technology-policies.jpg 1x, /assets/shared/img/image-information-technology-policies.jpg 2x"
+                                                      type="image/jpg"><img src="/assets/shared/img/image-information-technology-policies.jpg"
+                                                      class="expand-slider-item__img placeholder__item" alt=""
+                                                      loading="lazy">
+                                              </picture>
+                                          </div>
+
+                                          <div class="expand-slider-item__text-wrapper">
+                                              <p class="expand-slider-item__title">
+                                                數字基建
+                                              </p>
+
+                                              <div class="expand-slider-item__learn-more-wrapper">
+                                                  <span class="expand-slider-item__learn-more-btn btn">
+                                                      <span class="btn__text">
+                                                          了解更多
+                                                      </span>
+                                                  </span>
+                                              </div>
+                                          </div>
+                                      </a>
+                                  </div>
+                                  
+                              </div>
+
+                              <div class="swiper-control-wrap">
+                                  <div class="swiper-pagination js-swiper-pagination"></div>
+                                  <div class="js-swiper-control swiper-control"></div>
+                              </div>
+
+                              <div class="expand-slider-box__pic-swiper-control">
+                                  <button type="button" class="btn js-swiper-prev swiper-arrow swiper-button-prev">
+                                      <span class="sr-only">上一張投影片</span>
+                                  </button>
+                                  <button type="button" class="btn js-swiper-next swiper-arrow swiper-button-next">
+                                      <span class="sr-only">下一張投影片</span>
+                                  </button>
+                              </div>
+
+                          </div>
+                      </div>
+                  </div>
+
+
+
+
+
+                  <!-- End Swiper -->
+              </div>
+
+              <div class="expand-slider__bottom">
+                  <div class="expand-slider__text-wrapper">
+
+                      <div class="expand-slider__text-left">
+                          <div class="expand-slider__slogan-bottom-wrapper">
+                              <div class="expand-slider__slogan expand-slider__slogan--bottom">
+                                  以<strong>數字政策</strong>驅動智慧創新
+                              </div>
+                          </div>
+                      </div>
+                      <div class="expand-slider__text-right">
+                          <p class="expand-slider__desc" data-aos="fade-up">
+                            透過向各決策局和部門推廣數字科技及數據的潛力和功用，以及驅動政策制定和智慧創新的重要性，我們致力提高政府效率和服務，從而為市民和商界提供更佳服務。
+                          </p>
+                      </div>
+
+                  </div>
+
+              </div>
+              <div class="expand-slider__more-btn-wrapper" data-aos="fade-up">
+                  <a href="/tc/our_work/" class="btn">
+                      <span class="btn__text">更多關於我們</span>
+                  </a>
+              </div>
+              <div class="expand-slider__bg expand-slider-bg">
+                  <div class="expand-slider-bg__inner">
+                      <div class="js-swiper-container slider-normal">
+                          <div class="js-swiper swiper">
+                              <div class="swiper-wrapper js-swiper-list slider__list">
+
+
+                                  
+                                  <!-- Item -->
+                                  <div class="js-swiper-item swiper-slide">
+                                      <picture class="expand-slider-bg__pic">
+                                          <source srcset="/assets/shared/img/image-digital-government.jpg 1x, /assets/shared/img/image-digital-government.jpg 2x" type="image/jpg"><img
+                                              src="/assets/shared/img/image-digital-government.jpg" class="expand-slider-bg__img" alt=""
+                                              loading="lazy">
+                                      </picture>
+                                      <picture class="expand-slider-bg__pic expand-slider-bg__pic--mob">
+                                          <source srcset="/assets/shared/img/image-digital-government-mobile-bg-1x.jpg 1x, /assets/shared/img/image-digital-government-mobile-bg-2x.jpg 2x"
+                                              type="image/jpg"><img src="/assets/shared/img/image-digital-government-mobile-bg-1x.jpg"
+                                              class="expand-slider-bg__img expand-slider-bg__img--mob" alt=""
+                                              loading="lazy">
+                                      </picture>
+                                  </div>
+                                  <!-- End Item -->
+                                  
+                                  <!-- Item -->
+                                  <div class="js-swiper-item swiper-slide">
+                                      <picture class="expand-slider-bg__pic">
+                                          <source srcset="/assets/shared/img/image-data-governance.jpg 1x, /assets/shared/img/image-data-governance.jpg 2x" type="image/jpg"><img
+                                              src="/assets/shared/img/image-data-governance.jpg" class="expand-slider-bg__img" alt=""
+                                              loading="lazy">
+                                      </picture>
+                                      <picture class="expand-slider-bg__pic expand-slider-bg__pic--mob">
+                                          <source srcset="/assets/shared/img/image-data-governance-mobile-bg-1x.jpg 1x, /assets/shared/img/image-data-governance-mobile-bg-2x.jpg 2x"
+                                              type="image/jpg"><img src="/assets/shared/img/image-data-governance-mobile-bg-1x.jpg"
+                                              class="expand-slider-bg__img expand-slider-bg__img--mob" alt=""
+                                              loading="lazy">
+                                      </picture>
+                                  </div>
+                                  <!-- End Item -->
+                                  
+                                  <!-- Item -->
+                                  <div class="js-swiper-item swiper-slide">
+                                      <picture class="expand-slider-bg__pic">
+                                          <source srcset="/assets/shared/img/image-information-technology-policies.jpg 1x, /assets/shared/img/image-information-technology-policies.jpg 2x" type="image/jpg"><img
+                                              src="/assets/shared/img/image-information-technology-policies.jpg" class="expand-slider-bg__img" alt=""
+                                              loading="lazy">
+                                      </picture>
+                                      <picture class="expand-slider-bg__pic expand-slider-bg__pic--mob">
+                                          <source srcset="/assets/shared/img/image-information-technology-policies-mobile-bg-1x.jpg 1x, /assets/shared/img/image-information-technology-policies-mobile-bg-2x.jpg 2x"
+                                              type="image/jpg"><img src="/assets/shared/img/image-information-technology-policies-mobile-bg-1x.jpg"
+                                              class="expand-slider-bg__img expand-slider-bg__img--mob" alt=""
+                                              loading="lazy">
+                                      </picture>
+                                  </div>
+                                  <!-- End Item -->
+                                  
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+
+          </div>
+
+
+      </div>
+
+  </div>
+  <!-- <span class="expand-slider__end" aria-hidden="true"></span> -->
+</section>
+    <!-- Key Initiatives -->
+    <section class="key-init" id="key-initiatives">
+    <div class="key-init__pin js-keyinit-pin">
+      <div class="container key-init__text-container">
+        <div class="key-init__text">
+          <h2 class="key-init__title-sm">主要措施</h2>
+          <div class="key-init__title split-text">開拓創新、數字化及以民為本的措施</div>
+        </div>
+        <div class="key-init__button">
+          <a class="btn" href="/tc/initiatives/">
+            <span class="btn__text">我們的主要措施</span>
+          </a>
+        </div>
+      </div>
+      <div class="container key-init__items-container">
+        <div class="key-init__items-sizer">
+          <div class="key-init__column key-init__column--left"></div>
+          <div class="key-init__column key-init__column--right"></div>
+           <div class="key-init__item key-init__item--deco1">
+            <div class="key-init__item-body">
+              <a href="/tc/our_work/digital_infrastructure/mainland/gbacbdf/">
+                <div class="key-init__item-img">
+                  <img src="/public/img/common/landing/key-initiatives-cross-boundary.jpg" srcset="/public/img/common/landing/key-initiatives-cross-boundary.jpg 1x, /public/img/common/landing/key-initiatives-cross-boundary.jpg 2x" alt="促進粵港澳大灣區數據跨境流動">
+                </div>
+                <div class="key-init__item-text">
+                  促進粵港澳大灣區數據跨境流動
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="key-init__item key-init__item--deco2">
+            <div class="key-init__item-body">
+              <a href="https://www.iamsmart.gov.hk/tc/">
+                <div class="key-init__item-img">
+                  <img src="/public/img/common/landing/key-initiatives-iam-smart_tc.jpg" srcset="/public/img/common/landing/key-initiatives-iam-smart_tc.jpg 1x, /public/img/common/landing/key-initiatives-iam-smart_tc.jpg 2x" alt="「智方便」">
+                </div>
+                <div class="key-init__item-text">
+                  「智方便」
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="key-init__item key-init__item--deco3">
+            <div class="key-init__item-body">
+              <a href="https://www2.smartlab.gov.hk/tc/index.xhtml">
+                <div class="key-init__item-img">
+                  <img src="/public/img/common/landing/key-initiatives-smart-gov-innovation-lab.jpg" srcset="/public/img/common/landing/key-initiatives-smart-gov-innovation-lab.jpg 1x, /public/img/common/landing/key-initiatives-smart-gov-innovation-lab.jpg 2x" alt="智慧政府創新實驗室">
+                </div>
+                <div class="key-init__item-text">
+                  智慧政府創新實驗室
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="key-init__item key-init__item--deco4">
+            <div class="key-init__item-body">
+              <a href="https://www.it-lab.gov.hk/tc/index.php">
+                <div class="key-init__item-img">
+                  <img src="/public/img/common/landing/key-initiatives-it-innovation-lab.jpg" srcset="/public/img/common/landing/key-initiatives-it-innovation-lab.jpg 1x, /public/img/common/landing/key-initiatives-it-innovation-lab.jpg 2x" alt="學校IT創新實驗室計劃">
+                </div>
+                <div class="key-init__item-text">
+                  學校IT創新實驗室計劃
+                </div>
+              </a>
+            </div>
+          </div>
+  
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- What's New -->
+    <section class="whats-new homepage__section" id="whats-new">
+  <div class="whats-new__container">
+    <div class="homepage__section-header">
+      <h2 class="homepage__title">最新消息</h2>
+    </div>
+    <div class="whats-new__grid mt-8 mt-md-12 mt-lg-20 ">
+              <a class="whats-new__cell whats-new__cell--light-pink whats-new__cell--no-img" href="https://www.info.gov.hk/gia/general/202612/31/P2026123100249.htm">
+          <span class="whats-new__cell-text-wrapper">
+            <span class="whats-new__cell-date">
+              31-12-2026            </span>
+            <span class="tag mt-3 mt-md-4">
+              <span class="tag__text">
+                新聞公報              </span>
+            </span>
+            <span class="whats-new__cell-title mt-2 mt-md-3">
+              政府委任方便營商諮詢委員會委員            </span>
+          </span>
+        </a>
+              
+        <a class="whats-new__cell whats-new__cell--gradient whats-new__cell--blue whats-new__cell--lg" href="https://www.info.gov.hk/gia/general/202612/29/P2026122900214.htm">
+          <span class="whats-new__cell-text-wrapper">
+            <span class="whats-new__cell-date">
+              29-12-2026            </span>
+            <span class="tag mt-3 mt-md-4">
+              <span class="tag__text">
+              新聞公報              </span>
+            </span>
+            <span class="whats-new__cell-title mt-2 mt-md-3">
+              「智企理」數碼企業身份平台正式推出            </span>
+          </span>
+          <picture class="whats-new__cell-pic">
+            <source srcset="/public/img/whats-new/image-homepage-news-updated1-1x.jpg 1x" type="image/jpg" />
+            <source srcset="/public/img/whats-new/image-homepage-news-updated1-1x.jpg 2x" type="image/jpg" />
+            <img class="whats-new__cell-img" src="/public/img/whats-new/image-homepage-news-updated1-1x.jpg"
+              alt="「智企理」數碼企業身份平台正式推出" />
+          </picture>
+        </a> 
+
+              
+        <a class="whats-new__cell whats-new__cell--gradient whats-new__cell--blue whats-new__cell--lg" href="https://www.info.gov.hk/gia/general/202612/27/P2026122600248.htm">
+          <span class="whats-new__cell-text-wrapper">
+            <span class="whats-new__cell-date">
+              27-12-2026            </span>
+            <span class="tag mt-3 mt-md-4">
+              <span class="tag__text">
+              新聞公報              </span>
+            </span>
+            <span class="whats-new__cell-title mt-2 mt-md-3">
+              AI效能提升組持續推動部門創新應用人工智能            </span>
+          </span>
+          <picture class="whats-new__cell-pic">
+            <source srcset="/public/img/whats-new/image-homepage-news-updated2-1x.jpg 1x" type="image/jpg" />
+            <source srcset="/public/img/whats-new/image-homepage-news-updated2-1x.jpg 2x" type="image/jpg" />
+            <img class="whats-new__cell-img" src="/public/img/whats-new/image-homepage-news-updated2-1x.jpg"
+              alt="AI效能提升組持續推動部門創新應用人工智能" />
+          </picture>
+        </a> 
+
+              <a class="whats-new__cell whats-new__cell--light-pink whats-new__cell--no-img" href="/tc/about_us/vacancies/index.html">
+          <span class="whats-new__cell-text-wrapper">
+            <span class="whats-new__cell-date">
+              18-12-2026            </span>
+            <span class="tag mt-3 mt-md-4">
+              <span class="tag__text">
+                職位空缺              </span>
+            </span>
+            <span class="whats-new__cell-title mt-2 mt-md-3">
+              二級系統分析/程序編製主任（公務員職位空缺）            </span>
+          </span>
+        </a>
+          </div>
+    <a href="/tc/news/latest/" class="btn mt-8 mt-md-10 mt-lg-15">
+      所有消息    </a>
+  </div>
+</section>
+    <!-- Resources and Guidance -->
+    
+<section class="resources-and-guidance homepage__section" id="resources-and-guidance">
+  <div class="resources-and-guidance__deco"></div>
+  <div class="resources-and-guidance__container">
+    <div class="homepage__section-header">
+      <h2 class="homepage__title">資源和指引</h2>
+    </div>
+    <div class="tabs tabs-to-dropdown resources-and-guidance__tabs mt-10">
+      <div class="tab__content resources-and-guidance__content mt-6 mt-md-8 mt-lg-15">
+        <picture class="resources-and-guidance__left-pic">
+          <source srcset="/public/img/resources-and-guidance/image-resource-cover-1x.jpg 1x" type="image/jpg">
+          <source srcset="/public/img/resources-and-guidance/image-resource-cover-2x.jpg 2x" type="image/jpg">
+          <img class="resources-and-guidance__img" src="/public/img/resources-and-guidance/image-resource-cover-1x.jpg"
+            alt="">
+        </picture>
+        <div class="tabs__content resources-and-guidance__tabs-content">
+          <div class="tabs__content-pane resources-and-guidance__tab-content-pane fade" id="resources-all"
+            role="tabpanel" aria-labelledby="resources-all">
+            <ul class="resources-and-guidance__link-list">
+              <li class="resources-and-guidance__link-wrapper">
+                <a class="resources-and-guidance__link-item" href="/tc/our_work/digital_government/business_facilitation/">
+                  <div class="resources-and-guidance__link-content">
+                    <div class="resources-and-guidance__link-title">
+                      方便營商
+                    </div>
+                  </div>
+                  <div class="btn btn--circle resources-and-guidance__link-action">
+                    <span class="btn__icon ico ico--link-arrow resources-and-guidance__link-icon"></span>
+                  </div>
+                </a>
+              </li>
+              <li class="resources-and-guidance__link-wrapper">
+                <a class="resources-and-guidance__link-item" href="/tc/our_work/digital_government/suppliers/">
+                  <div class="resources-and-guidance__link-content">
+                    <div class="resources-and-guidance__link-title">
+                      供應商社群入門網站
+                    </div>
+                  </div>
+                  <div class="btn btn--circle resources-and-guidance__link-action">
+                    <span class="btn__icon ico ico--link-arrow resources-and-guidance__link-icon"></span>
+                  </div>
+                </a>
+              </li>
+              <li class="resources-and-guidance__link-wrapper">
+                <a class="resources-and-guidance__link-item" href="https://www.cybersecurity.hk/tc/index.php">
+                  <div class="resources-and-guidance__link-content">
+                    <div class="resources-and-guidance__link-title">
+                      網路安全資訊站
+                    </div>
+                  </div>
+                  <div class="btn btn--circle resources-and-guidance__link-action">
+                    <span class="btn__icon ico ico--link-arrow resources-and-guidance__link-icon"></span>
+                  </div>
+                </a>
+              </li>
+              <li class="resources-and-guidance__link-wrapper">
+                <a class="resources-and-guidance__link-item" href="/tc/our_work/digital_infrastructure/digital_inclusion/accessibility/">
+                  <div class="resources-and-guidance__link-content">
+                    <div class="resources-and-guidance__link-title">
+                      數碼無障礙運動
+                    </div>
+                  </div>
+                  <div class="btn btn--circle resources-and-guidance__link-action" href="#">
+                    <span class="btn__icon ico ico--link-arrow resources-and-guidance__link-icon"></span>
+                  </div>
+                </a>
+              </li>
+              <li class="resources-and-guidance__link-wrapper">
+                <a class="resources-and-guidance__link-item" href="/tc/our_work/digital_infrastructure/industry_development/ict_manpower/student_it_corner/index.html">
+                  <div class="resources-and-guidance__link-content">
+                    <div class="resources-and-guidance__link-title">
+                      學生IT園地
+                    </div>
+                  </div>
+                  <div class="btn btn--circle resources-and-guidance__link-action">
+                    <span class="btn__icon ico ico--link-arrow resources-and-guidance__link-icon"></span>
+                  </div>
+                </a>
+              </li>
+              <li class="resources-and-guidance__link-wrapper">
+                <a class="resources-and-guidance__link-item" href="/tc/our_work/digital_infrastructure/industry_development/industry_support/event_calendar/">
+                  <div class="resources-and-guidance__link-content">
+                    <div class="resources-and-guidance__link-title">
+                      資訊及通訊科技活動日誌
+                    </div>
+                  </div>
+                  <div class="btn btn--circle resources-and-guidance__link-action">
+                    <span class="btn__icon ico ico--link-arrow resources-and-guidance__link-icon"></span>
+                  </div>
+                </a>
+              </li>
+              <li class="resources-and-guidance__link-wrapper">
+                <a class="resources-and-guidance__link-item" href="/tc/service_desk/equal_opportunities/promotion_racial_equality/">
+                  <div class="resources-and-guidance__link-content">
+                    <div class="resources-and-guidance__link-title">
+                      促進種族平等
+                    </div>
+                  </div>
+                  <div class="btn btn--circle resources-and-guidance__link-action">
+                    <span class="btn__icon ico ico--link-arrow resources-and-guidance__link-icon"></span>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- Tab panes -->
+
+    </div>
+
+    <a href="/tc/service_desk/" class="btn mt-8 mt-md-10 mt-lg-15">
+      所有相關資源
+    </a>
+  </div>
+</section>
+
+    <nav id="home-scrollspy" class="home-scrollspy" aria-label="部分">
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <a class="home-scrollspy__link nav-link" href="#who-we-are" aria-label="關於我們"></a>
+        </li>
+        <li class="nav-item">
+          <a class="home-scrollspy__link nav-link" href="#key-initiatives" aria-label="主要措施"></a>
+        </li>
+        <li class="nav-item">
+          <a class="home-scrollspy__link nav-link" href="#whats-new" aria-label="最新消息"></a>
+        </li>
+        <li class="nav-item">
+          <a class="home-scrollspy__link nav-link" href="#resources-and-guidance" aria-label="資源和指引"></a>
+        </li>
+      </ul>
+    </nav>
+        </main>
+      
+    <div class="footer-slider" data-aos="fade-in">
+   <div class="js-swiper swiper">
+      <div class="swiper-wrapper">
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="/tc/our_work/digital_infrastructure/mainland/gbacbdf/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/CBDF_192_TC.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/CBDF_192_TC.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/CBDF_192_TC.png" alt="促進粵港澳大灣區數據跨境流動"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://nslexhibition.hk"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/securitylaw_tc.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/securitylaw_tc.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/securitylaw_tc.png" alt="《香港國安法》公布實施6周年網上展覽"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.imace.org.hk/zh"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/IMACE_TC.gif 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/IMACE_TC.gif 2x"><img class="footer-slider__img" src="/public/img/quick-links/IMACE_TC.gif" alt="醫學實證與臨床卓越研究所（醫卓所）"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.icac.org.hk/icac/elect/re/tc/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Rural_Elections_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Rural_Elections_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/Rural_Elections_tc.jpg" alt="維護廉潔鄉郊選舉"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.budget.gov.hk/consultation27/chi/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/budget_Consul_2027_tc.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/budget_Consul_2027_tc.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/budget_Consul_2027_tc.png" alt="2027-28年度財政預算案公眾諮詢"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="/tc/our_work/digital_infrastructure/digital_inclusion/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/smart_silver_tc.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/smart_silver_tc.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/smart_silver_tc.png" alt="「友智識」社區數碼共融計劃"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://eform.cefs.gov.hk/form/hhb002/tc/?utm_source=programmatic&amp;utm_medium=display&amp;utm_campaign=phcc_hhb002_2026"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/check_TC.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/check_TC.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/check_TC.jpg" alt="為頭家 及早CHECK"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.itib.gov.hk/zh-hk/payloadexpert/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Space.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Space.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/Space.jpg" alt="國家載人航天工程專題網頁"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.policyaddress.gov.hk/2026/tc/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/PA2026_tc.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/PA2026_tc.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/PA2026_tc.png" alt="行政長官2026年施政報告"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.hk5yplan.gov.hk/2026-2030/tc/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/5YP2026_TC.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/5YP2026_TC.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/5YP2026_TC.png" alt="香港特別行政區經濟和社會發展第一個五年規劃（2026–2030年）"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="/tc/our_work/digital_infrastructure/digital_inclusion/ict_training_programmes_for_elderly/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Training_2026_2028_TC.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Training_2026_2028_TC.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/Training_2026_2028_TC.png" alt="「友智識」長者進階數碼培訓計劃：2026-2028年度課程現正接受報名 費用全免"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.smelink.gov.hk/zh/web/sme-portal/decarbonisation-business-action.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/B_EN_TC.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/B_EN_TC.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/B_EN_TC.png" alt="一站式專題網頁連結中小企有關減碳和碳審計的資訊和服務"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.iamsmart.gov.hk/tc/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon-iAMSmart.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon-iAMSmart.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon-iAMSmart.jpg" alt="「智方便」"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.sehk.gov.hk/tc/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Enterprises_tc.gif 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Enterprises_tc.gif 2x"><img class="footer-slider__img" src="/public/img/quick-links/Enterprises_tc.gif" alt="支持社企　日日友建樹 "></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.hygieneblackspots.gov.hk/tc/feature-report.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/ViewingHygieneBlackSpots_TC.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/ViewingHygieneBlackSpots_TC.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/ViewingHygieneBlackSpots_TC.jpg" alt="檢視衞生黑點"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.nd.gov.hk/tc/CBD.html "><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/CBD_banner_tc.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/CBD_banner_tc.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/CBD_banner_tc.png" alt="立法管制大麻二酚（CBD）"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.nsed.gov.hk/index.php?l=tc"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/nsed_banner_v2.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/nsed_banner_v2.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/nsed_banner_v2.jpg" alt="全民國家安全教育日 "></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.ehealth.gov.hk/tc/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/ehealth.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/ehealth.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/ehealth.png" alt="電子健康系統（醫健通）"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.cmab.gov.hk/improvement/tc/home/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/eletoral-190x132px-TC.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/eletoral-190x132px-TC.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/eletoral-190x132px-TC.png" alt="完善選舉制度　落實愛國者治港"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://csdi.gov.hk/zh-hk/home"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_chland-en-tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_chland-en-tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_chland-en-tc.jpg" alt="空間數據共享平台網站"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.isd.gov.hk/nationalsecurity/chi/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_NSL_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_NSL_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_NSL_tc.jpg" alt="維護國家安全"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="/tc/our_work/digital_infrastructure/smart_lampposts/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/banner_smart_lampposts_tc.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/banner_smart_lampposts_tc.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/banner_smart_lampposts_tc.png" alt="多功能智慧燈柱"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="/tc/our_work/digital_infrastructure/industry_development/industry_support/event_calendar/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_ictevent_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_ictevent_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_ictevent_tc.jpg" alt="資訊及通訊科技活動日誌"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.smartlab.gov.hk/tc/index.xhtml"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Icon_smartlab_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/Icon_smartlab_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/Icon_smartlab_tc.jpg" alt="智慧政府創新實驗室"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.talent.gov.hk/home?lang=zh_HK"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/talentgovhk_v3_190x132.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/talentgovhk_v3_190x132.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/talentgovhk_v3_190x132.png" alt="talent.gov.hk"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.ipd.gov.hk/chi/intellectual_property/patents/New_Patent_System.htm"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/PatentEBanner_TC_190_132.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/PatentEBanner_TC_190_132.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/PatentEBanner_TC_190_132.jpg" alt="新專利制度"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.it2.gov.hk/tc/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/ICTElderly_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/ICTElderly_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/ICTElderly_tc.jpg" alt="「友智識」樂齡IT易學站"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.legalhub.gov.hk/chi/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_legalhub_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_legalhub_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_legalhub_tc.jpg" alt="香港法律樞紐"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.bayarea.gov.hk/tc/home/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_cmab-bayarea_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_cmab-bayarea_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_cmab-bayarea_tc.jpg" alt="粵港澳大灣區"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.cybersechub.hk/tc/home/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/CybersecInfohub.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/CybersecInfohub.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/CybersecInfohub.jpg" alt="Cybersec Infohub"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://psic.icac.org.hk/zh-hant"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_psic.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_psic.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_psic.png" alt="私營機構誠信建設中心"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.cybersecurity.hk/tc/index.php"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_cybersecurity.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_cybersecurity.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_cybersecurity.jpg" alt="網絡安全資訊站"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.smartcity.gov.hk/tc.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/smartcity_TC.png 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/smartcity_TC.png 2x"><img class="footer-slider__img" src="/public/img/quick-links/smartcity_TC.png" alt="香港智慧城市"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="/tc/our_work/digital_infrastructure/digital_inclusion/accessibility/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_wmac_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_wmac_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_wmac_tc.jpg" alt="數碼無障礙運動"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="/tc/our_work/digital_infrastructure/mainland/cepa/mr_ecert/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_gdhkxr_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_gdhkxr_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_gdhkxr_tc.jpg" alt="粵港兩地電子簽名證書互認"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.mcor.swd.gov.hk/tc/3e.php"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_swd_marketing.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_swd_marketing.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_swd_marketing.jpg" alt="康復服務市場顧問辦事處"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.datacentre.gov.hk/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_datacentre_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_datacentre_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_datacentre_tc.jpg" alt="在香港發展數據中心"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.wi-fi.hk/zh-HK"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_wifi.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_wifi.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_wifi.jpg" alt="Wi-Fi․HK"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.gov.hk/tc/residents/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_govhk_new_2.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_govhk_new_2.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_govhk_new_2.jpg" alt="連結到「香港政府一站通」"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.govcert.gov.hk/tc/index.html"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_govcert_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_govcert_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_govcert_tc.jpg" alt="政府電腦保安事故協調中心 (GovCERT․HK)"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://data.gov.hk/tc"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_datagovhk.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_datagovhk.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_datagovhk.jpg" alt="資料一線通"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.hkictawards.hk/tc/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_ictaward.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_ictaward.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_ictaward.jpg" alt="香港資訊及通訊科技獎"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.infosec.gov.hk/tc"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_infosec.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_infosec.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_infosec.jpg" alt="資訊安全網"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="/tc/our_work/digital_infrastructure/industry_development/ict_manpower/student_it_corner/study_corner/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/student_it_corner_icon_tc.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/student_it_corner_icon_tc.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/student_it_corner_icon_tc.jpg" alt="學生IT園地"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.1823.gov.hk/tc"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/promoicon_1823.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/promoicon_1823.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/promoicon_1823.jpg" alt="https://www.1823.gov.hk/tc"></picture></a></div>
+         <div class="swiper-slide js-swiper-item"><a class="footer-slider__link" href="https://www.sie.gov.hk/tc/"><picture class="footer-slider__item-img">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_SIE.jpg 1x">
+                  <source type="image/jpg" srcset="/public/img/quick-links/icon_SIE.jpg 2x"><img class="footer-slider__img" src="/public/img/quick-links/icon_SIE.jpg" alt="社創基金"></picture></a></div>
+      </div>
+   </div>
+   <div class="js-swiper-control swiper-control">
+      <div class="js-swiper-prev btn btn--circle ico footer-slider__nav-btn footer-slider__nav-btn--prev"></div>
+      <div class="js-swiper-pagination footer-slider__pagi"></div>
+      <div class="js-swiper-next btn btn--circle footer-slider__nav-btn footer-slider__nav-btn--next ico"></div>
+   </div>
+</div>
+    <footer class="page-foot">
+      <button class="page-foot__to-top-btn btn btn--circle-lg btn--gray" aria-label="回到頂部"><span class="ico ico--back-to-top"></span></button><div class="page-foot__main">
+   <div class="page-foot__main-inner"> 
+			<div class="page-foot__contact">
+	<p class="page-foot__site-name">數字政策辦公室</p>
+	<p class="page-foot__contact-item">
+		<span class="ico ico--location"></span>
+		<span class="page-foot__contact-label">
+            香港九龍長沙灣東京街西3號庫務大樓14樓
+		</span>
+	</p>
+	<p class="page-foot__contact-item">
+		<span class="ico ico--phone-call"></span>
+		<span class="sr-only">電話號碼</span>
+		<span class="page-foot__contact-label">
+            (852) 3847 7439
+		</span>
+	</p>
+	<p class="page-foot__contact-item">
+		<span class="ico ico--fax-outline"></span>
+		<span class="sr-only">傳真號碼</span>
+		<span class="page-foot__contact-label">
+            (852) 2802 4549
+		</span>
+	</p>
+	<p class="page-foot__contact-item">
+		<span class="ico ico--mail"></span>
+		<a href="mailto:enquiry@digitalpolicy.gov.hk" class="page-foot__contact-label">
+            enquiry@digitalpolicy.gov.hk
+		</a>
+	</p>
+</div>			
+      <ul class="page-foot__menu">
+         <li class="page-foot__menu-item"><a class="page-foot__menu-title" href="/tc/about_us/">關於我們</a><ul class="page-foot__submenu">
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/org_chart/">組織圖</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/committees/">諮詢委員會及小組委員會</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/work_force/">專業人員</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/vacancies/">職位空缺</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/estimates/">開支預算</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/perf_pledges/">服務承諾</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/consolidated_annual_open_data_plans/">年度整合開放數據計劃（包含空間數據計劃）</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/environment_management/">數字政策辦公室的環保管理工作</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/about_us/facts/">資料和數字</a></li>
+            </ul>
+         </li>
+         <li class="page-foot__menu-item"><a class="page-foot__menu-title" href="/tc/our_work/">我們的工作</a><ul class="page-foot__submenu">
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/digital_government/">數字政府</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/data_governance/">數據治理</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/digital_infrastructure/">數字基建</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/success_stories/">成功案例</a></li>
+            </ul>
+         </li>
+         <li class="page-foot__menu-item"><a class="page-foot__menu-title" href="/tc/initiatives/">主要措施</a><ul class="page-foot__submenu">
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/digital_infrastructure/mainland/gbacbdf/">促進粵港澳大灣區數據跨境流動</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/data_governance/common_data_platforms/iam_smart/">「智方便」 </a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/digital_infrastructure/industry_development/ai_subsidy_scheme/">人工智能資助計劃</a></li>
+               <li><a class="page-foot__submenu-link" href="https://ai.digitalpolicy.gov.hk/tc/">AI資訊平台</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/data_governance/policies_standards/hk_ai_research_development_institute/">香港人工智能研發院</a></li>
+               <li><a class="page-foot__submenu-link" href="https://www.it-lab.gov.hk/tc/index.php">學校IT創新實驗室計劃</a></li>
+               <li><a class="page-foot__submenu-link" href="https://www2.smartlab.gov.hk/tc/index.xhtml">智慧政府創新實驗室</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/digital_government/">推動數字政府</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/digital_infrastructure/digital_inclusion/">推動數碼共融及數碼無障礙</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/data_governance/policies_standards/">優化數據治理</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/digital_infrastructure/information_cyber_security/">提升資訊及網絡安全</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/our_work/digital_infrastructure/mainland/">促進與內地數字化發展</a></li>
+            </ul>
+         </li>
+         <li class="page-foot__menu-item"><a class="page-foot__menu-title" href="/tc/news/latest/">最新消息</a><ul class="page-foot__submenu">
+               <li><a class="page-foot__submenu-link" href="/tc/news/latest/">近期更新</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/news/press_releases/">新聞公報</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/news/events/">活動</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/news/legco_papers/">立法會文件</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/news/publications/">刊物</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/news/consultations/">諮詢文件</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/news/notices/">一般告示</a></li>
+            </ul>
+         </li>
+         <li class="page-foot__menu-item"><a class="page-foot__menu-title" href="/tc/service_desk/">相關資源</a><ul class="page-foot__submenu">
+               <li><a class="page-foot__submenu-link" href="/tc/service_desk/access_to_information/">公開資料</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/service_desk/equal_opportunities/">平等機會</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/service_desk/public_forms/">公用表格</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/service_desk/eservices/">電子服務</a></li>
+               <li><a class="page-foot__submenu-link" href="/tc/service_desk/related_links/">相關網址</a></li>
+            </ul>
+         </li>
+         <li class="page-foot__menu-item"><a class="page-foot__menu-title" href="/tc/contact_us/">聯絡我們</a></li>
+      </ul>
+   </div>
+   <div class="page-foot__logo-group"><a id="wcagLogo" class="page-foot__logo-link" target="_blank" href="https://www.w3.org/WAI/WCAG2AA-Conformance"><picture class="page-foot__logo-pic">
+            <source srcset="/public/img/logo/footer/image-footer-wcag-logo-1x.png 1x" type="image/png">
+            <source srcset="/public/img/logo/footer/image-footer-wcag-logo-2x.png 2x" type="image/png"><img class="page-foot__logo-img" src="/public/img/logo/footer/image-footer-wcag-logo-1x.png" alt="WCAG 2"></picture></a><a class="page-foot__logo-link" target="_blank" href="https://www.gov.hk/tc"><picture class="page-foot__logo-pic">
+            <source srcset="/public/img/logo/footer/image-footer-gov-logo1-1x.png 1x" type="image/png">
+            <source srcset="/public/img/logo/footer/image-footer-gov-logo1-2x.png 2x" type="image/png"><img class="page-foot__logo-img" src="/public/img/logo/footer/image-footer-gov-logo1-1x.png" alt="香港政府一站通"></picture></a><a class="page-foot__logo-link" target="_blank" href="https://www.brandhk.gov.hk/zh-hk/"><picture class="page-foot__logo-pic">
+            <source srcset="/public/img/logo/footer/image-footer-gov-logo3-1x.png 1x" type="image/png">
+            <source srcset="/public/img/logo/footer/image-footer-gov-logo3-2x.png 2x" type="image/png"><img class="page-foot__logo-img" src="/public/img/logo/footer/image-footer-gov-logo3-1x.png" alt="香港品牌形象 - 亞洲國際都會"></picture></a><a class="page-foot__logo-link" target="_blank" href="https://www.caringcompany.org.hk/"><picture class="page-foot__logo-pic">
+            <source srcset="/public/img/logo/footer/image-footer-caring_org-logo-1x.png 1x" type="image/png">
+            <source srcset="/public/img/logo/footer/image-footer-caring_org-logo-2x.png 2x" type="image/png"><img class="page-foot__logo-img" src="/public/img/logo/footer/image-footer-caring_org-logo-1x.png" alt="「同心展關懷」標誌"></picture></a><a class="page-foot__logo-link" target="_blank" href="https://www.caringcompany.org.hk/"><picture class="page-foot__logo-pic"> 
+							<source srcset="/public/img/logo/footer/image-footer-caring_org_perf_recog-tc-logo-1x.png 1x" type="image/png"/>
+							<source srcset="/public/img/logo/footer/image-footer-caring_org_perf_recog-tc-logo-2x.png 2x" type="image/png"/>
+							<img class="page-foot__logo-img" style="width: 84px" alt="「商界展關懷」表現嘉許標誌" src="/public/img/logo/footer/image-footer-caring_org_perf_recog-tc-logo-1x.png"></picture></a><a class="page-foot__logo-link" target="_blank" href="https://www.pcpd.org.hk/privacyfriendlyawards/tc/index.html"><picture class="page-foot__logo-pic">
+            <source srcset="/public/img/logo/footer/image-footer-PFA-logo-1x.png 1x" type="image/png">
+            <source srcset="/public/img/logo/footer/image-footer-PFA-logo-2x.png 2x" type="image/png"><img class="page-foot__logo-img" style="width: 300px" src="/public/img/logo/footer/image-footer-PFA-logo-1x.png" alt="私隱之友嘉許獎"></picture></a><a class="page-foot__logo-link" target="_blank" href="https://govmedia.com/co-written-partner/event-news/digital-policy-office-hksar-government-wins-govmedia-conference-awards-2026"><picture class="page-foot__logo-pic">
+            <source srcset="/public/img/logo/footer/image-footer-govmedia_awards-logo-1x.png 1x" type="image/png">
+            <source srcset="/public/img/logo/footer/image-footer-govmedia_awards-logo-2x.png 2x" type="image/png"><img class="page-foot__logo-img" src="/public/img/logo/footer/image-footer-govmedia_awards-logo-1x.png" alt="GovMedia Awards 2026 - 年度香港電子政務項目—智慧政府"></picture></a></div>
+</div>      <!-- Footer -->
+<div class="page-foot__btm">
+	<nav>
+		<ul class="page-foot__btm-menu">
+			<li><a class="page-foot__btm-menu-link" href="/tc/" >主頁</a></li>
+			<li><a class="page-foot__btm-menu-link" href="/tc/sitemap/">網頁指南</a></li>
+			<li><a class="page-foot__btm-menu-link" href="/tc/important_notices/">重要告示</a></li>
+			<li><a class="page-foot__btm-menu-link" href="/tc/privacy_policy/">私隱政策</a></li>
+		</ul>
+	</nav>
+	<div class="page-foot__btm-info">
+		<span>2024 &copy; 數字政策辦公室</span>
+		<div style="display:none;" id="dateReview">覆檢日期：</div>
+		<div style="display:none;" id="dateRevision">修訂日期：</div>
+		<div id="revisionDate">31/12/2026</div>
+	</div>
+</div>
+<!-- END Footer  -->    </footer>
+  </div>
+
+	    <script src="/assets/themes/main/js/plugins.js" type="module"></script>
+    <script src="/assets/themes/main/js/app.js" type="module"></script>
+  
+  
+      
+</body>
+</html>

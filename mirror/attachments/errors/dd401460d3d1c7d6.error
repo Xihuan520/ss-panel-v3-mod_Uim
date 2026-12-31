@@ -1,0 +1,1 @@
+ConnectionError: HTTPConnectionPool(host='www.civil.usherbrooke.ca', port=80): Max retries exceeded with url: /cours/gci215a/empire-state-building.jpg (Caused by NameResolutionError("HTTPConnection(host='www.civil.usherbrooke.ca', port=80): Failed to resolve 'www.civil.usherbrooke.ca' ([Errno -2] Na

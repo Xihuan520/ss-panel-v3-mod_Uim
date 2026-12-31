@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>404 - 페이지를 찾을 수 없습니다 | 한글 TeX 사용자 모임</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="404 - 페이지를 찾을 수 없습니다" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="description" content="TeX은 생각을 가장 정확하고 아름답게 표현하는 사람들의 언어입니다." />
+<meta property="og:description" content="TeX은 생각을 가장 정확하고 아름답게 표현하는 사람들의 언어입니다." />
+<link rel="canonical" href="https://www.ktug.org/404.html" />
+<meta property="og:url" content="https://www.ktug.org/404.html" />
+<meta property="og:site_name" content="한글 TeX 사용자 모임" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="404 - 페이지를 찾을 수 없습니다" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"TeX은 생각을 가장 정확하고 아름답게 표현하는 사람들의 언어입니다.","headline":"404 - 페이지를 찾을 수 없습니다","url":"https://www.ktug.org/404.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <link rel="stylesheet" href="/assets/css/main.css">
+    
+    
+    
+    
+</head>
+<body>
+    <header class="site-header">
+    <div class="container">
+        <div class="header-content">
+            <a href="/" class="site-logo">
+                <picture>
+                    <source media="(max-width: 768px)" type="image/webp" srcset="/assets/images/logo/ktug-logo-lioness-head-60.webp 1x, /assets/images/logo/ktug-logo-lioness-head-120.webp 2x">
+                    <source media="(max-width: 768px)" srcset="/assets/images/logo/ktug-logo-lioness-head-60.png 1x, /assets/images/logo/ktug-logo-lioness-head-120.png 2x">
+                    <source type="image/webp" srcset="/assets/images/logo/ktug-logo-lioness-60.webp 1x, /assets/images/logo/ktug-logo-lioness-120.webp 2x">
+                    <img src="/assets/images/logo/ktug-logo-lioness-60.png" srcset="/assets/images/logo/ktug-logo-lioness-120.png 2x" width="91" height="60" alt="Korean TeX Users Group 로고" class="site-logo-image">
+                </picture>
+                <span class="site-title">한글 <span class="tex-logo" role="img" aria-label="TeX">T<span class="tex-logo-e">e</span>X</span> 사용자 모임</span>
+            </a>
+            
+            <nav class="site-nav">
+                <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu">
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <li class="">
+                        <a href="/" 
+                           
+                           >
+                            처음으로
+                            
+                        </a>
+                        
+                    </li>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <li class="has-submenu">
+                        <a href="/about/" 
+                           
+                           >
+                            소개
+                            <span class="submenu-toggle">▼</span>
+                        </a>
+                        
+                        <ul class="submenu">
+                            
+                            
+                            
+                            <li>
+                                <a href="/about/tex-latex/"
+                                   
+                                   >
+                                    TeX과 LaTeX
+                                </a>
+                            </li>
+                            
+                            
+                            
+                            <li>
+                                <a href="/about/ktug-kts/"
+                                   
+                                   >
+                                    KTUG과 KTS
+                                </a>
+                            </li>
+                            
+                            
+                            
+                            <li>
+                                <a href="/about/ktug-site/"
+                                   
+                                   >
+                                    WWW.KTUG.ORG
+                                </a>
+                            </li>
+                            
+                        </ul>
+                        
+                    </li>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <li class="has-submenu">
+                        <a href="/getting-started/" 
+                           
+                           >
+                            시작하기
+                            <span class="submenu-toggle">▼</span>
+                        </a>
+                        
+                        <ul class="submenu">
+                            
+                            
+                            
+                            <li>
+                                <a href="/getting-started/before-you-start/"
+                                   
+                                   >
+                                    시작하기 전에
+                                </a>
+                            </li>
+                            
+                            
+                            
+                            <li>
+                                <a href="/getting-started/windows-miktex/"
+                                   
+                                   >
+                                    Windows에서 MiKTeX 시작하기
+                                </a>
+                            </li>
+                            
+                            
+                            
+                            <li>
+                                <a href="/getting-started/windows-texlive/"
+                                   
+                                   >
+                                    Windows에서 TeX Live 시작하기
+                                </a>
+                            </li>
+                            
+                            
+                            
+                            <li>
+                                <a href="/getting-started/macos-mactex/"
+                                   
+                                   >
+                                    macOS에서 MacTeX 시작하기
+                                </a>
+                            </li>
+                            
+                        </ul>
+                        
+                    </li>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <li class="">
+                        <a href="/readings/" 
+                           
+                           >
+                            읽을거리
+                            
+                        </a>
+                        
+                    </li>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <li class="has-submenu">
+                        <a href="/community/" 
+                           
+                           >
+                            커뮤니티
+                            <span class="submenu-toggle">▼</span>
+                        </a>
+                        
+                        <ul class="submenu">
+                            
+                            
+                            
+                            <li>
+                                <a href="https://discourse.ktug.org"
+                                   
+                                   target="_blank" rel="noopener noreferrer">
+                                    KTUG 마당
+                                </a>
+                            </li>
+                            
+                            
+                            
+                            <li>
+                                <a href="https://github.com/KoreanTUG"
+                                   
+                                   target="_blank" rel="noopener noreferrer">
+                                    GitHub Organization
+                                </a>
+                            </li>
+                            
+                        </ul>
+                        
+                    </li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const navToggle = document.querySelector('.nav-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+    
+    if (navToggle && navMenu) {
+        navToggle.addEventListener('click', function() {
+            const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+            navToggle.setAttribute('aria-expanded', !isExpanded);
+            navMenu.classList.toggle('active');
+        });
+    }
+    
+    // 데스크톱 하위 메뉴가 창 오른쪽 밖으로 나가면 그만큼 왼쪽으로 당긴다
+    function fitSubmenu(li) {
+        const submenu = li.querySelector('.submenu');
+        if (!submenu) return;
+        submenu.style.left = '';
+        if (window.getComputedStyle(submenu).position !== 'absolute') return; // 모바일 메뉴
+
+        const hidden = window.getComputedStyle(submenu).display === 'none';
+        if (hidden) {
+            submenu.style.visibility = 'hidden';
+            submenu.style.display = 'block';
+        }
+        const margin = 8;
+        const rect = submenu.getBoundingClientRect();
+        const overflow = rect.right - (document.documentElement.clientWidth - margin);
+        if (hidden) {
+            submenu.style.display = '';
+            submenu.style.visibility = '';
+        }
+        if (overflow > 0) {
+            submenu.style.left = -Math.min(overflow, Math.max(rect.left - margin, 0)) + 'px';
+        }
+    }
+
+    document.querySelectorAll('.has-submenu').forEach(function(li) {
+        li.addEventListener('mouseenter', function() { fitSubmenu(li); });
+        li.addEventListener('focusin', function() { fitSubmenu(li); });
+    });
+
+    // 하위 메뉴 토글 (데스크톱 및 모바일 모두)
+    const submenuItems = document.querySelectorAll('.has-submenu > a');
+    
+    submenuItems.forEach(function(item) {
+        item.addEventListener('click', function(e) {
+            const parent = this.parentElement;
+            fitSubmenu(parent);
+            const submenu = parent.querySelector('.submenu');
+            const isMobile = window.innerWidth <= 768;
+            const isSubmenuOpen = parent.classList.contains('submenu-open');
+            // CSS hover로 인해 하위 메뉴가 실제로 보이는지 확인
+            const isSubmenuVisible = submenu && window.getComputedStyle(submenu).display !== 'none';
+            
+            // 모바일에서는 항상 토글하고 링크 이동 방지
+            if (isMobile) {
+                e.preventDefault();
+                parent.classList.toggle('submenu-open');
+            } else {
+                // 데스크톱에서는 하위 메뉴가 보이면 토글만, 안 보이면 링크로 이동
+                if (isSubmenuOpen || isSubmenuVisible) {
+                    // 하위 메뉴가 보이면 토글만 (링크 이동 방지)
+                    e.preventDefault();
+                    
+                    // 다른 하위 메뉴 닫기
+                    document.querySelectorAll('.has-submenu').forEach(function(menu) {
+                        if (menu !== parent) {
+                            menu.classList.remove('submenu-open');
+                        }
+                    });
+                    
+                    // 현재 하위 메뉴 토글
+                    if (isSubmenuOpen) {
+                        parent.classList.remove('submenu-open');
+                    } else {
+                        parent.classList.add('submenu-open');
+                    }
+                } else {
+                    // 하위 메뉴가 안 보이면 링크로 이동 (토글하지 않음)
+                    // 링크가 정상적으로 동작하도록 preventDefault 호출하지 않음
+                    // 다른 하위 메뉴만 닫기
+                    document.querySelectorAll('.has-submenu').forEach(function(menu) {
+                        if (menu !== parent) {
+                            menu.classList.remove('submenu-open');
+                        }
+                    });
+                }
+            }
+        });
+    });
+    
+    // 하위 메뉴 외부 클릭 시 닫기
+    document.addEventListener('click', function(e) {
+        // 하위 메뉴 항목 클릭은 링크가 정상 동작하도록 허용
+        if (e.target.closest('.submenu a')) {
+            // 하위 메뉴 항목 클릭 시 하위 메뉴 닫기 (링크는 정상 동작)
+            setTimeout(function() {
+                document.querySelectorAll('.has-submenu').forEach(function(menu) {
+                    menu.classList.remove('submenu-open');
+                });
+            }, 0);
+            return;
+        }
+        // 하위 메뉴 외부 클릭 시에만 닫기
+        if (!e.target.closest('.has-submenu')) {
+            document.querySelectorAll('.has-submenu').forEach(function(menu) {
+                menu.classList.remove('submenu-open');
+            });
+        }
+    });
+});
+</script>
+
+    
+    <main class="main-content">
+        <div class="error-page">
+    <div class="container">
+        <div class="error-content">
+            <h1>404</h1>
+            <h2>페이지를 찾을 수 없습니다</h2>
+            <p>요청하신 페이지가 존재하지 않거나 이동되었을 수 있습니다.</p>
+            <div class="error-actions">
+                <a href="/" class="btn btn-primary">홈으로 돌아가기</a>
+                <a href="/getting-started/" class="btn btn-secondary">시작하기 보기</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.error-page {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 0;
+}
+
+.error-content {
+    text-align: center;
+    max-width: 600px;
+}
+
+.error-content h1 {
+    font-size: 8rem;
+    font-weight: 700;
+    color: #1a6fb0;
+    margin-bottom: 1rem;
+    line-height: 1;
+}
+
+.error-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.error-content p {
+    font-size: 1.125rem;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.error-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .error-content h1 {
+        font-size: 5rem;
+    }
+    
+    .error-content h2 {
+        font-size: 1.5rem;
+    }
+}
+</style>
+
+
+
+    </main>
+    
+    <footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>한글 TeX 사용자 모임</h3>
+                <p>TeX은 생각을 가장 정확하고 아름답게 표현하는 사람들의 언어입니다.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>바로가기</h4>
+                <ul>
+                    
+                    <li><a href="/">처음으로</a></li>
+                    
+                    <li><a href="/about/">소개</a></li>
+                    
+                    <li><a href="/getting-started/">시작하기</a></li>
+                    
+                    <li><a href="/readings/">읽을거리</a></li>
+                    
+                    <li><a href="/community/">커뮤니티</a></li>
+                    
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; <span class="current-year">2026</span> 한글 TeX 사용자 모임. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+<script>
+document.querySelectorAll('.current-year').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+});
+</script>
+
+
+
+    
+    
+</body>
+</html>
+
+

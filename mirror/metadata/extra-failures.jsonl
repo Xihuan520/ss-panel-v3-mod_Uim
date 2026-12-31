@@ -1,0 +1,13 @@
+{"resource": "hooks", "error": "gh: Not Found (HTTP 404)\ngh: This API operation needs the \"admin:repo_hook\" scope. To request it, run:  gh auth refresh -h github.com -s admin:repo_hook\n", "at": "2026-12-31T17:37:36.519617+00:00"}
+{"resource": "deploy-keys", "error": "gh: Not Found (HTTP 404)\n", "at": "2026-12-31T17:37:37.877021+00:00"}
+{"resource": "repository-traffic-clones", "error": "gh: Must have push access to repository (HTTP 403)\n", "at": "2026-12-31T17:37:40.370399+00:00"}
+{"resource": "repository-traffic-views", "error": "gh: Must have push access to repository (HTTP 403)\n", "at": "2026-12-31T17:37:40.994552+00:00"}
+{"resource": "repository-traffic-popular-paths", "error": "gh: Must have push access to repository (HTTP 403)\n", "at": "2026-12-31T17:37:41.636213+00:00"}
+{"resource": "repository-traffic-popular-referrers", "error": "gh: Must have push access to repository (HTTP 403)\n", "at": "2026-12-31T17:37:42.369763+00:00"}
+{"resource": "branch-protection:dependabot/npm_and_yarn/uim-index-dev/decode-uri-component-0.2.2", "error": "gh: Not Found (HTTP 404)\n", "at": "2026-12-31T17:37:43.093523+00:00"}
+{"resource": "branch-protection:dependabot/npm_and_yarn/uim-index-dev/http-cache-semantics-and-npm--removed", "error": "gh: Not Found (HTTP 404)\n", "at": "2026-12-31T17:37:43.822804+00:00"}
+{"resource": "branch-protection:dependabot/npm_and_yarn/uim-index-dev/json5-and-vue/cli-plugin-babel-and-vue/cli-service-2.2.3", "error": "gh: Not Found (HTTP 404)\n", "at": "2026-12-31T17:37:44.581689+00:00"}
+{"resource": "branch-protection:dependabot/npm_and_yarn/uim-index-dev/minimist-and-npm-and-mkdirp-and-loader-fs-cache-1.2.8", "error": "gh: Not Found (HTTP 404)\n", "at": "2026-12-31T17:37:45.326970+00:00"}
+{"resource": "branch-protection:dependabot/npm_and_yarn/uim-index-dev/qs-and-express-6.5.3", "error": "gh: Not Found (HTTP 404)\n", "at": "2026-12-31T17:37:46.096355+00:00"}
+{"resource": "branch-protection:dependabot/npm_and_yarn/uim-index-dev/tough-cookie-and-npm-and-vue/cli-plugin-babel-and-vue/cli-plugin-eslint-and-vue/cli-service--removed", "error": "gh: Not Found (HTTP 404)\n", "at": "2026-12-31T17:37:46.870411+00:00"}
+{"resource": "branch-protection:master", "error": "gh: Not Found (HTTP 404)\n", "at": "2026-12-31T17:37:47.627176+00:00"}

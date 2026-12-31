@@ -1,0 +1,193 @@
+{
+  "generated_at": "2026-12-31T17:42:17.154844+00:00",
+  "candidates": 1133,
+  "newly_fetched": 1133,
+  "ok": 1108,
+  "failed": 25,
+  "standard_cached": 0,
+  "failed_urls": [
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage-lock.json?ref=2311c8912a176c37fec8895da3424244f5321987",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0001-pr.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage-lock.json?ref=fa819afd9a58550ee2f4bf633434803010feaa5f",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0004-pr.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage.json?ref=98c4307881ff3ab7aef60d86dadd1b1167734b3e",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0003-pr.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage-lock.json?ref=98c4307881ff3ab7aef60d86dadd1b1167734b3e",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0003-pr.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage-lock.json?ref=91ac48d377509b47709289b22fffb6251a692871",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0002-pr.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage-lock.json?ref=03b3f5274208f8b96264d42d00be822a48c49430",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0005-pr.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage.json?ref=03b3f5274208f8b96264d42d00be822a48c49430",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0005-pr.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage-lock.json?ref=e742e5b20f10c4980c15398651a14c374abc8759",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0006-pr.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/contents/uim-index-dev%2Fpackage.json?ref=e742e5b20f10c4980c15398651a14c374abc8759",
+      "error": "HTTP 403",
+      "sources": [
+        "mirror/pulls/0006-pr.json"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/GeekQu/PANEL_DOC/master/GeekQu",
+      "error": "HTTP 404",
+      "sources": [
+        "config/.config.example.php"
+      ]
+    },
+    {
+      "url": "http://bufanyun.cn-bj.ufileos.com/uploads_ml/20200225_ee8edecdb148d579db6cb0e9904e6362.png",
+      "error": "HTTP 404",
+      "sources": [
+        "app/Controllers/Admin/AgentController.php",
+        "app/Models/AgentConfig.php"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/lhie1/Rules/master/SSEncrypt.module",
+      "error": "HTTP 404",
+      "sources": [
+        "app/Utils/AppURI.php"
+      ]
+    },
+    {
+      "url": "https://d2v9y0dukr6mq2.cloudfront.net/video/thumbnail/J9H9WF0/night-sky-full-of-stars-fantasy-animation-made-of-magical-sparkly-light-particles-flickering-on-a-purple-blue-gradient-background_bajacpz7x_thumbnail-full01.png",
+      "error": "HTTP 404",
+      "sources": [
+        "public/assets/css/blk-design-system.css",
+        "public/assets/public/css/blk-design-system.css"
+      ]
+    },
+    {
+      "url": "http://source.icu-project.org/repos/icu/data/trunk/charset/data/xml/gb-18030-2000.xml",
+      "error": "HTTP 404",
+      "sources": [
+        "public/theme/malio/assets/modules/datatables/datatables.js"
+      ]
+    },
+    {
+      "url": "https://www.ecma-international.org/news/TC45_current_work/Office%20Open%20XML%20Part%204%20-%20Markup%20Language%20Reference.pdf",
+      "error": "HTTP 404",
+      "sources": [
+        "public/theme/malio/assets/modules/datatables/datatables.js"
+      ]
+    },
+    {
+      "url": "http://ktug.org/~nomos/harfbuzz-hangul/hangulshaper.pdf",
+      "error": "HTTP 404",
+      "sources": [
+        "public/theme/malio/assets/modules/datatables/datatables.js"
+      ]
+    },
+    {
+      "url": "http://www.example.com/image.png",
+      "error": "HTTP 404",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/textile/test.js",
+        "public/theme/material/editor/lib/codemirror/mode/textile/test.js"
+      ]
+    },
+    {
+      "url": "http://www.civil.usherbrooke.ca/cours/gci215a/empire-state-building.jpg",
+      "error": "ConnectionError: HTTPConnectionPool(host='www.civil.usherbrooke.ca', port=80): Max retries exceeded with url: /cours/gci215a/empire-state-building.jpg (Caused by NameResolutionError(\"HTTPConnection(host='www.civil.usherbrooke.ca', port=80): Failed to resolve 'www.civil.usherbrooke.ca' ([Errno -2] Na",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/javascript/json-ld.html",
+        "public/theme/material/editor/lib/codemirror/mode/javascript/json-ld.html"
+      ]
+    },
+    {
+      "url": "http://infocenter.arm.com/help/topic/com.arm.doc.qrc0001l/QRC0001_UAL.pdf",
+      "error": "HTTP 503",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/gas/gas.js",
+        "public/theme/material/editor/lib/codemirror/mode/gas/gas.js"
+      ]
+    },
+    {
+      "url": "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0301h/DDI0301H_arm1176jzfs_r0p7_trm.pdf",
+      "error": "HTTP 503",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/gas/gas.js",
+        "public/theme/material/editor/lib/codemirror/mode/gas/gas.js"
+      ]
+    },
+    {
+      "url": "https://s.yimg.com/os/mit/media/m/weather/images/icons/l/44d-100567.png",
+      "error": "HTTP 503",
+      "sources": [
+        "public/theme/malio/assets/modules/simple-weather/jquery.simpleWeather.js",
+        "public/theme/malio/assets/modules/simple-weather/jquery.simpleWeather.min.js"
+      ]
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Serbia_location_map_%28with_Kosovo%29.svg",
+      "error": "HTTP 503",
+      "sources": [
+        "public/theme/malio/assets/modules/jqvmap/dist/maps/jquery.vmap.serbia.js"
+      ]
+    },
+    {
+      "url": "http://www.google.com/images/logo_sm.gif",
+      "error": "HTTP 503",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/mode/css/gss.html"
+      ]
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/BlankMapTurkishProvincesRegions.svg",
+      "error": "HTTP 503",
+      "sources": [
+        "public/theme/malio/assets/modules/jqvmap/dist/maps/jquery.vmap.turkey.js"
+      ]
+    },
+    {
+      "url": "http://ethanschoonover.com/solarized/img/solarized-palette.png",
+      "error": "HTTP 503",
+      "sources": [
+        "public/theme/malio/assets/modules/codemirror/theme/solarized.css",
+        "public/theme/material/editor/lib/codemirror/theme/solarized.css"
+      ]
+    }
+  ]
+}

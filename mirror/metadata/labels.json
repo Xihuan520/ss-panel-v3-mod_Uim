@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1886496317,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzE3",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/bug",
+    "name": "bug",
+    "color": "d73a4a",
+    "default": true,
+    "description": "Something isn't working",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 5765312163,
+    "node_id": "LA_kwDODpeEfs8AAAABV6Ouow",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/dependencies",
+    "name": "dependencies",
+    "color": "0366d6",
+    "default": false,
+    "description": "Pull requests that update a dependency file",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1886496319,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzE5",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/documentation",
+    "name": "documentation",
+    "color": "0075ca",
+    "default": true,
+    "description": "Improvements or additions to documentation",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1886496321,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzIx",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/duplicate",
+    "name": "duplicate",
+    "color": "cfd3d7",
+    "default": true,
+    "description": "This issue or pull request already exists",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1886496322,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzIy",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/enhancement",
+    "name": "enhancement",
+    "color": "a2eeef",
+    "default": true,
+    "description": "New feature or request",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1886496324,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzI0",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/good%20first%20issue",
+    "name": "good first issue",
+    "color": "7057ff",
+    "default": true,
+    "description": "Good for newcomers",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1886496323,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzIz",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/help%20wanted",
+    "name": "help wanted",
+    "color": "008672",
+    "default": true,
+    "description": "Extra attention is needed",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1886496325,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzI1",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/invalid",
+    "name": "invalid",
+    "color": "e4e669",
+    "default": true,
+    "description": "This doesn't seem right",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 5765312171,
+    "node_id": "LA_kwDODpeEfs8AAAABV6Ouqw",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/javascript",
+    "name": "javascript",
+    "color": "168700",
+    "default": false,
+    "description": "Pull requests that update Javascript code",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1886496326,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzI2",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/question",
+    "name": "question",
+    "color": "d876e3",
+    "default": true,
+    "description": "Further information is requested",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1886496327,
+    "node_id": "MDU6TGFiZWwxODg2NDk2MzI3",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/labels/wontfix",
+    "name": "wontfix",
+    "color": "ffffff",
+    "default": true,
+    "description": "This will not be worked on",
+    "archived_at": null,
+    "archived_by": null
+  }
+]

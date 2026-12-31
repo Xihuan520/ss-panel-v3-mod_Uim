@@ -1,0 +1,111 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+	<head>
+		<!-- Meta tags -->
+		<meta http-equiv="content-type" content="text/html; charset=utf-8">
+		
+		<link rel="shortcut icon" type="image/ico" href="/media/images/favicon.ico">
+		<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="https://www.sprymedia.co.uk/rss.xml">
+		
+		<title>SpryMedia | User interface design and development</title>
+		<style type="text/css" title="currentStyle">
+			@import "media/css/site.css";
+		</style>
+	</head>
+	<body id="index">
+		<div id="page_wrapper">
+			<div id="header" class="header_to_the_point">
+								<div id="header_name">
+					<a href="/">SpryMedia <span>ui development</span></a>
+				</div>
+				<div id="header_links">
+					<ul>
+						<li><a class="active" href="/index">home</a></li>
+						<li><a  href="/portfolio">portfolio</a></li>
+						<li><a  href="/reflections">reflections</a></li>
+						<li><a  href="/about">about</a></li>
+						<li><a  href="/contact">contact</a></li>
+					</ul>
+				</div>
+				<div id="header_text">
+					<span class="text_1">so, let's get</span>
+					<span class="text_2">straight to the point</span>
+					<span class="text_3">shall we?</span>
+					<span class="text_4"><a href="/contact">get in touch &gt;</a></span>
+				</div>
+			</div>
+				
+			<!-- Main content -->
+			<div id="container">
+				
+				<div>
+					<div class="column_1_3">
+						<a href="/article/Grid">Grid</a><br>
+						<p>A bookmarklet which overlays a highly configurable layout grid over a web-page. Grid can be set to match any set of dimensions, allowing easy development of CSS layouts in the web-browser.</p>
+						
+						<a href="/article/Rule">Rule</a><br>
+						<p>Also a bookmarklet, Rule displays rulers on a page, with all the expected features of the rulers found in a desktop design application, including guides which snap to block display elements and origin location control.</p>
+						
+						<a href="/article/Unit">Unit</a><br>
+						<p>Unit allows measurements to be made between any two points on a web-page, giving basic information about each of the points clicked on, and drawing a line on the page for the measurement.</p>
+						
+						<a href="/article/Crosshair">Crosshair</a><br>
+						<p>Completing my design suite, Crosshair draws a crosshair cursor on the page to assist in layout alignment. Cursor information is also presented in a tooltip.</p>
+						
+						<a href="/article/Design">Design</a><br>
+						<p>The above four design assistive tools are all available in a handy single package called Design, which can be exceptionally useful for web-developers working in the browser. Each component part works well with the other parts.</p>
+					</div>
+
+					<div class="column_1_3">
+						<a href="/conditional-css/reflection">Conditional-CSS</a><br>
+						<p>If you have ever been frustrated by CSS bugs in the various browsers and thought "if I could just send this CSS parameter to this browser, and this one to that browser" then Conditional-CSS is perfect for you. Allowing you to work around browser bugs, Conditional-CSS allows IE style conditional comment inline with your stylesheets.</p>
+						
+						<a href="/article/Visual+Event+2">Visual Event</a><br>
+						<p>Even though Javascript (in the browser at least) is an event driven programming paradigm, it can often be really quite difficult to identify which elements will trigger an action. Visual Event is a bookmarklet designed to address exactly this problem.</p>
+						
+						<a href="/article/Integrity">Integrity</a><br>
+						<p>Integrity is a tool which check that all links and media on your web-site are valid and responding okay. If a particular link is found to give an error, then this is highlighted in the generated map of your site.</p>
+						
+						<a href="/article/Label">Label</a><br>
+						<p>It can often be difficult when discussing with clients to show them exactly what you mean on the telephone. With print drafts we could have stuck post-its on the hard-copy, Label now provides this option digitally!</p>
+					</div>
+
+					<div class="column_1_3r">
+						<a href="http://www.datatables.net">DataTables</a><br>
+						<p>Built from the ground up with progressive enhancement in mind, DataTables is a jQuery plugin which provides extensive support for interactive HTML tables. With features such as pagination, filtering, sorting and internationalisation (among many others!) this plug-in is extremely flexible.</p>
+						
+						<a href="/article/KeyTable">KeyTable</a><br>
+						<p>KeyTable provides Excel style keyboard navigation for any HTML table. With event binding and DataTables integration, this little library can seriously improve accessibility for dynamic tables.</p>
+						
+						<a href="/article/SprySpell">SprySpell</a><br>
+						<p>Spelling mistakes on a web-site can make your site (or worse your firm) look unreliable and careless, but they can creep through the net so easily! SprySpell will parse your web-page for spelling mistakes and display correction suggestions inline with the page.</p>
+						
+						<a href="/article/Secret">Secret</a><br>
+						<p>Secret is a Javascript library which can pick out letters from any rendered HTML page and display them on screen in a 'magical' way. While mainly developed as experimentation, there are a number of interesting use cases.</p>
+						
+						<a href="/article/Alert+-+Javascript+dialogue+controls">Alert</a><br>
+						<p>The confirm() and alert() functions in Javascript are very convenient, but in many cases simply don't make sense (Okay/Cancel might not suit a posed question). Alert allows you to build custom alert controls in the style of desktop applications.</p>
+					</div>
+				</div>
+				<div class="clear"></div>
+				
+				<div class="column_1_3">
+					<h1><a href="/about">About</a></h1>
+					<p>SpryMedia is a web user-interface development studio based in Bonnie Scotland.</p>
+					<p>On this site you will find some of our software, as well as musings on UI development and the state of the web. This site also hosts various projects such as DataTables, Design, Visual Event and SprySpell.</p>
+					<p>If you would like to work with SpryMedia on a development project, please <a href="/contact">get in touch</a>!</p>
+				</div>
+				
+				<div class="column_2_3r">
+					<h1><a href="/news">Elsewhere on the web</a></h1>
+					<div class="column_1_3 news_link">	<a href="http://tilomitra.com/the-crazy-world-of-code/">Crazy code</a><br>	Ever feel a little bit overwhelmed with the number of code libraries that are available? Take a look at this post and feel a bit better about the world.</div><div class="column_1_3r news_link">	<a href="https://addons.opera.com/en/addons/extensions/details/visual-event-2/1.0/?display=en">Visual Event for Opera</a><br>	Victor Grischenko has wrapped Visual Event up in an Opera extension, making it even easier to use Visual Event in Opera now.</div><div class="column_1_3 news_link">	<a href="http://www.logicspot.com/posts/how-do-i-find-event-handlers-for-any-dom-element/">Why Visual Event</a><br>	Mark Haller of LogicSpot does a superb job of introducing the exact reasons for which I created Visual Event!</div><div class="column_1_3r news_link">	<a href="https://www.youtube.com/watch?v=d0x52u2yzgI">Bullet time surfing</a><br>	What could possibly be cooler than surfing? Surfing with bullet time captures - amazing work from Rip Curl. Seriously - watch the video!</div><div class="column_1_3 news_link">	<a href="http://blogs.adobe.com/flex/2011/11/your-questions-about-flex.html">Big changes for Flash</a><br>	This week Adobe has announced an end to mobile Flash development and Flex now appears to be heading out of the door as well.</div><div class="column_1_3r news_link">	<a href="http://blogs.msdn.com/b/ie/archive/2011/10/27/best-practices-for-getting-started-with-svg.aspx">Getting started with SVG</a><br>	Interesting post from the IEBlog about how to get started with SVG. With the level of support in browser now, SVG will hopefully go prime time.</div>				</div>
+				<div class="clear"></div>
+				
+				<!-- Footer -->
+								<div id="footer" style="text-align:center;">
+					<span style="font-size:10px;">&copy; SpryMedia 2007-2026 - All rights reserved</span>
+				</div>			</div>
+		</div>
+		
+				<script defer data-domain="sprymedia.co.uk" src="https://plausible.sprymedia.co.uk/js/loader.js"></script>	</body>
+</html>

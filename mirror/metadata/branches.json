@@ -1,0 +1,58 @@
+[
+  {
+    "name": "dependabot/npm_and_yarn/uim-index-dev/decode-uri-component-0.2.2",
+    "commit": {
+      "sha": "2311c8912a176c37fec8895da3424244f5321987",
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/commits/2311c8912a176c37fec8895da3424244f5321987"
+    },
+    "protected": false
+  },
+  {
+    "name": "dependabot/npm_and_yarn/uim-index-dev/http-cache-semantics-and-npm--removed",
+    "commit": {
+      "sha": "98c4307881ff3ab7aef60d86dadd1b1167734b3e",
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/commits/98c4307881ff3ab7aef60d86dadd1b1167734b3e"
+    },
+    "protected": false
+  },
+  {
+    "name": "dependabot/npm_and_yarn/uim-index-dev/json5-and-vue/cli-plugin-babel-and-vue/cli-service-2.2.3",
+    "commit": {
+      "sha": "03b3f5274208f8b96264d42d00be822a48c49430",
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/commits/03b3f5274208f8b96264d42d00be822a48c49430"
+    },
+    "protected": false
+  },
+  {
+    "name": "dependabot/npm_and_yarn/uim-index-dev/minimist-and-npm-and-mkdirp-and-loader-fs-cache-1.2.8",
+    "commit": {
+      "sha": "fa819afd9a58550ee2f4bf633434803010feaa5f",
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/commits/fa819afd9a58550ee2f4bf633434803010feaa5f"
+    },
+    "protected": false
+  },
+  {
+    "name": "dependabot/npm_and_yarn/uim-index-dev/qs-and-express-6.5.3",
+    "commit": {
+      "sha": "91ac48d377509b47709289b22fffb6251a692871",
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/commits/91ac48d377509b47709289b22fffb6251a692871"
+    },
+    "protected": false
+  },
+  {
+    "name": "dependabot/npm_and_yarn/uim-index-dev/tough-cookie-and-npm-and-vue/cli-plugin-babel-and-vue/cli-plugin-eslint-and-vue/cli-service--removed",
+    "commit": {
+      "sha": "e742e5b20f10c4980c15398651a14c374abc8759",
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/commits/e742e5b20f10c4980c15398651a14c374abc8759"
+    },
+    "protected": false
+  },
+  {
+    "name": "master",
+    "commit": {
+      "sha": "e509ca8d51361e89d4a99978ad6af69ee7c42c41",
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/commits/e509ca8d51361e89d4a99978ad6af69ee7c42c41"
+    },
+    "protected": false
+  }
+]

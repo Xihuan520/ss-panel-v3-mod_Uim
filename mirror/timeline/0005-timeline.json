@@ -1,0 +1,110 @@
+[
+  {
+    "sha": "03b3f5274208f8b96264d42d00be822a48c49430",
+    "node_id": "C_kwDODpeEftoAKDAzYjNmNTI3NDIwOGY4Yjk2MjY0ZDQyZDAwYmU4MjJhNDhjNDk0MzA",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/git/commits/03b3f5274208f8b96264d42d00be822a48c49430",
+    "html_url": "https://github.com/bufanyun/ss-panel-v3-mod_Uim/commit/03b3f5274208f8b96264d42d00be822a48c49430",
+    "author": {
+      "name": "dependabot[bot]",
+      "email": "49699333+dependabot[bot]@users.noreply.github.com",
+      "date": "2023-07-23T07:37:37Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2023-07-23T07:37:37Z"
+    },
+    "tree": {
+      "sha": "ca7bb55249ac75f5ffb6c916a9513133b3f84f30",
+      "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/git/trees/ca7bb55249ac75f5ffb6c916a9513133b3f84f30"
+    },
+    "message": "Bump json5, @vue/cli-plugin-babel and @vue/cli-service in /uim-index-dev\n\nBumps [json5](https://github.com/json5/json5) to 2.2.3 and updates ancestor dependencies [json5](https://github.com/json5/json5), [@vue/cli-plugin-babel](https://github.com/vuejs/vue-cli/tree/HEAD/packages/@vue/cli-plugin-babel) and [@vue/cli-service](https://github.com/vuejs/vue-cli/tree/HEAD/packages/@vue/cli-service). These dependencies need to be updated together.\n\n\nUpdates `json5` from 1.0.1 to 2.2.3\n- [Release notes](https://github.com/json5/json5/releases)\n- [Changelog](https://github.com/json5/json5/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/json5/json5/compare/v1.0.1...v2.2.3)\n\nUpdates `@vue/cli-plugin-babel` from 3.8.0 to 3.8.0\n- [Release notes](https://github.com/vuejs/vue-cli/releases)\n- [Changelog](https://github.com/vuejs/vue-cli/blob/dev/CHANGELOG.md)\n- [Commits](https://github.com/vuejs/vue-cli/commits/v3.8.0/packages/@vue/cli-plugin-babel)\n\nUpdates `@vue/cli-service` from 3.8.4 to 5.0.8\n- [Release notes](https://github.com/vuejs/vue-cli/releases)\n- [Changelog](https://github.com/vuejs/vue-cli/blob/dev/CHANGELOG.md)\n- [Commits](https://github.com/vuejs/vue-cli/commits/v5.0.8/packages/@vue/cli-service)\n\n---\nupdated-dependencies:\n- dependency-name: json5\n  dependency-type: indirect\n- dependency-name: \"@vue/cli-plugin-babel\"\n  dependency-type: direct:development\n- dependency-name: \"@vue/cli-service\"\n  dependency-type: direct:development\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "parents": [
+      {
+        "sha": "e509ca8d51361e89d4a99978ad6af69ee7c42c41",
+        "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/git/commits/e509ca8d51361e89d4a99978ad6af69ee7c42c41",
+        "html_url": "https://github.com/bufanyun/ss-panel-v3-mod_Uim/commit/e509ca8d51361e89d4a99978ad6af69ee7c42c41"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJkvNjBCRBK7hj4Ov3rIwAAIMkIAF5mC6DGp1r/x1YkYFMe9Nk+\n8SbxVTi/oD5qMmL0y1F801/bExfPEakTMrGjvwxDEPIG9Cgx3u2xQObD0xOudLL2\nJBpU2azWlL1wEYxxck2EdjTBfO4R7Qgq4ZpqVfD0Hk1CoeNMrBKOZQsQxHFv9Uhp\n2sIBAgOPOQKgv7mvnyVvDfu1l5OsE4CC+M4V79Eit2zTjTGjj7tNLNajXcVRayFI\nMjttbfdNVIMWIfPJ8xgKMgn6rbkhne26xTKE0vsw1m5b/BD995q62Ckc/j7xZdel\nkO7b6Kj4CzbOPYFdgsSqEDNtXux49uqlYrb1tttWYgbfX4u+8rRO/93vPT56t2g=\n=kxd2\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree ca7bb55249ac75f5ffb6c916a9513133b3f84f30\nparent e509ca8d51361e89d4a99978ad6af69ee7c42c41\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1690097857 +0000\ncommitter GitHub <noreply@github.com> 1690097857 +0000\n\nBump json5, @vue/cli-plugin-babel and @vue/cli-service in /uim-index-dev\n\nBumps [json5](https://github.com/json5/json5) to 2.2.3 and updates ancestor dependencies [json5](https://github.com/json5/json5), [@vue/cli-plugin-babel](https://github.com/vuejs/vue-cli/tree/HEAD/packages/@vue/cli-plugin-babel) and [@vue/cli-service](https://github.com/vuejs/vue-cli/tree/HEAD/packages/@vue/cli-service). These dependencies need to be updated together.\n\n\nUpdates `json5` from 1.0.1 to 2.2.3\n- [Release notes](https://github.com/json5/json5/releases)\n- [Changelog](https://github.com/json5/json5/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/json5/json5/compare/v1.0.1...v2.2.3)\n\nUpdates `@vue/cli-plugin-babel` from 3.8.0 to 3.8.0\n- [Release notes](https://github.com/vuejs/vue-cli/releases)\n- [Changelog](https://github.com/vuejs/vue-cli/blob/dev/CHANGELOG.md)\n- [Commits](https://github.com/vuejs/vue-cli/commits/v3.8.0/packages/@vue/cli-plugin-babel)\n\nUpdates `@vue/cli-service` from 3.8.4 to 5.0.8\n- [Release notes](https://github.com/vuejs/vue-cli/releases)\n- [Changelog](https://github.com/vuejs/vue-cli/blob/dev/CHANGELOG.md)\n- [Commits](https://github.com/vuejs/vue-cli/commits/v5.0.8/packages/@vue/cli-service)\n\n---\nupdated-dependencies:\n- dependency-name: json5\n  dependency-type: indirect\n- dependency-name: \"@vue/cli-plugin-babel\"\n  dependency-type: direct:development\n- dependency-name: \"@vue/cli-service\"\n  dependency-type: direct:development\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "id": 9892289993,
+    "node_id": "LE_lADODpeEfs5sTZs8zwAAAAJNoF3J",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/issues/events/9892289993",
+    "actor": {
+      "login": "dependabot[bot]",
+      "id": 49699333,
+      "node_id": "MDM6Qm90NDk2OTkzMzM=",
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+      "html_url": "https://github.com/apps/dependabot",
+      "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "labeled",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2023-07-23T07:37:39Z",
+    "label": {
+      "name": "dependencies",
+      "color": "0366d6"
+    },
+    "intent": null,
+    "performed_via_github_app": null
+  },
+  {
+    "id": 9892289995,
+    "node_id": "LE_lADODpeEfs5sTZs8zwAAAAJNoF3L",
+    "url": "https://api.github.com/repos/bufanyun/ss-panel-v3-mod_Uim/issues/events/9892289995",
+    "actor": {
+      "login": "dependabot[bot]",
+      "id": 49699333,
+      "node_id": "MDM6Qm90NDk2OTkzMzM=",
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+      "html_url": "https://github.com/apps/dependabot",
+      "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "labeled",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2023-07-23T07:37:39Z",
+    "label": {
+      "name": "javascript",
+      "color": "168700"
+    },
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

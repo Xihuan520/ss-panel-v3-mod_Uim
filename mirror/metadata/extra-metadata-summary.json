@@ -1,0 +1,22 @@
+{
+  "upstream": "bufanyun/ss-panel-v3-mod_Uim",
+  "generated_at": "2026-12-31T17:37:33.370084+00:00",
+  "resources": {
+    "branches": 7,
+    "all-commits": 3,
+    "pull-requests-full": 6,
+    "hooks": "error: gh: Not Found (HTTP 404)\ngh: This API operation needs the \"admin:repo_hook\" scope. To request it, run:  gh auth refresh -h github.com -s admin:repo_hook\n",
+    "deployments": 0,
+    "deploy-keys": "error: gh: Not Found (HTTP 404)\n",
+    "actions-workflows": 0,
+    "actions-runs": 0,
+    "repository-traffic-clones": "error: gh: Must have push access to repository (HTTP 403)\n",
+    "repository-traffic-views": "error: gh: Must have push access to repository (HTTP 403)\n",
+    "repository-traffic-popular-paths": "error: gh: Must have push access to repository (HTTP 403)\n",
+    "repository-traffic-popular-referrers": "error: gh: Must have push access to repository (HTTP 403)\n"
+  },
+  "timeline_threads": 6,
+  "action_runs": 0,
+  "action_logs": 0,
+  "failures": 13
+}
