@@ -1,16 +1,14 @@
 {
-  "status": "failed",
-  "generated_at": "2026-12-31T18:00:42.212922+00:00",
-  "errors": [
-    "changed refs: ['refs/heads/master']"
-  ],
+  "status": "completed_with_warnings",
+  "generated_at": "2026-12-31T18:03:27.663896+00:00",
+  "errors": [],
   "warnings": [
     "extra metadata failures: 13",
     "25 attachment URLs failed after retries; evidence in attachments/errors",
     "16 external legacy URLs unavailable; see attachments/rescue/rescue-summary.json"
   ],
   "checks": {
-    "generated_at": "2026-12-31T18:00:40.534955+00:00",
+    "generated_at": "2026-12-31T18:03:25.982769+00:00",
     "target": "Xihuan520/ss-panel-v3-mod_Uim",
     "git": {
       "local_expected_refs": 20,
@@ -18,9 +16,7 @@
       "pr_heads": 6,
       "pr_merge_refs": 6,
       "missing_remote": [],
-      "changed": [
-        "refs/heads/master"
-      ],
+      "changed": [],
       "extra_remote": []
     },
     "threads": {
